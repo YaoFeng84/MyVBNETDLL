@@ -1,0 +1,8 @@
+D:\VB.netDll\VBNETDLL\VBNETDLL\bin\Debug\VBNETDLL.dll
+D:\VB.netDll\VBNETDLL\VBNETDLL\bin\Debug\VBNETDLL.pdb
+D:\VB.netDll\VBNETDLL\VBNETDLL\bin\Debug\VBNETDLL.xml
+D:\VB.netDll\VBNETDLL\VBNETDLL\obj\Debug\VBNETDLL.Resources.resources
+D:\VB.netDll\VBNETDLL\VBNETDLL\obj\Debug\VBNETDLL.vbproj.GenerateResource.Cache
+D:\VB.netDll\VBNETDLL\VBNETDLL\obj\Debug\VBNETDLL.dll
+D:\VB.netDll\VBNETDLL\VBNETDLL\obj\Debug\VBNETDLL.xml
+D:\VB.netDll\VBNETDLL\VBNETDLL\obj\Debug\VBNETDLL.pdb

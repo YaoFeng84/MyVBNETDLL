@@ -1,0 +1,606 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+MyDll
+</name>
+</assembly>
+<members>
+<member name="M:MyDll.OtherFUN.IsASCII(System.String)">
+	<summary>
+ 判断是否为Ascii串（33~126）
+ </summary>
+	<param name="str"></param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.IsNUMBER(System.String)">
+	<summary>
+ 判断是否数字串
+ </summary>
+	<param name="str"></param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.SmallByteToInt(System.Byte[])">
+	<summary>
+ 小端字节 转 整型
+ </summary>
+	<param name="bdata">小端字节数组</param>
+	<returns>整型数值</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.BigByteToInt(System.Byte[])">
+	<summary>
+ 大端字节 转 整型
+ </summary>
+	<param name="bdata">大端字节数组</param>
+	<returns>整型数值</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.IntToSmall4Byte(System.Int32)">
+	<summary>
+ 数值转小端存放的4字节
+ </summary>
+	<param name="num">待转数值</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.IntToBig4Byte(System.Int32)">
+	<summary>
+ 数值转大端存放的4字节
+ </summary>
+	<param name="num">待转数值</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.OxStrToInt(System.String,System.Int64@)">
+	<summary>
+ 0x开头的十六进制数值字符串 转 十进制数值字符串
+ </summary>
+	<param name="OxStr">待转换的十六进制数值字符串</param>
+	<param name="IntVal">返回的十进制数值</param>
+	<returns>0:转换成功 小于0:转换失败</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.IntToOxStr(System.Int64,System.String@)">
+	<summary>
+ 将十进制数值 转 0x开头的十六进制数值字符串
+ </summary>
+	<param name="IntVal">待转换的十进制数值</param>
+	<param name="OxStr">转换后的十六进制数值字符串</param>
+	<returns>0:转换成功 小于0:转换失败</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.ByteTo0xStr(System.Byte)">
+	<summary>
+ 字节值 转 字节串
+ </summary>
+	<param name="b">字节值</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.ByteTo0xStr(System.Byte,System.String@)">
+	<summary>
+ 字节值 转 字节串
+ </summary>
+	<param name="b">字节值</param>
+	<param name="OxStr">返回的字节串</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.CheckIsNetPort(System.String)">
+	<summary>
+ 判断字符串是否为网络端口值
+ </summary>
+	<param name="pn">网络端口值</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.CheckIsNetIP(System.String)">
+	<summary>
+ 判断字符串是否为网络IP地址
+ </summary>
+	<param name="ips">网络IP字符串</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.NetIPSToNetIPV(System.String)">
+	<summary>
+ 网络IP字符串 转 网络IP值
+ </summary>
+	<param name="ips">网络IP字符串</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.NetIPVToNetIPS(System.Int32[])">
+	<summary>
+ 网络IP值 转 网络IP字符串
+ </summary>
+	<param name="ip">网络IP值</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.获取子字符串数(System.String,System.String)">
+	<summary>
+ 计算母字符串中以分隔符划分的子字符串数,忽略首尾出现的分隔符
+ </summary>
+	<param name="母字符串">待计算的字符串</param>
+	<param name="分隔符">分隔标识符</param>
+	<returns>返回子字符串数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.获取子字符串(System.String,System.String,System.UInt32,System.String@)">
+	<summary>
+ 从母字符串中根据分隔符为标识提取指定索引号的子字符串并返回子字符串
+ </summary>
+	<param name="母字符串">待提取的字符串</param>
+	<param name="分隔符">分隔标识符</param>
+	<param name="子索引号">提取索引号，从0开始</param>
+	<param name="子字符串">存放提取到的字符串</param>
+	<returns>真:表示操作成功 假:表示操作失败</returns>
+	<remarks>不支持中文分隔符</remarks>
+</member><member name="M:MyDll.OtherFUN.获取子字符串(System.String,System.String,System.String@)">
+	<summary>
+ 从母字符串中根据分隔符为标识提取各子字符串并返回子字符串
+ </summary>
+	<param name="母字符串">母字符串</param>
+	<param name="分隔符">分隔符，支持中文且多个字节</param>
+	<param name="结果">操作结果</param>
+	<returns>子字符串数组</returns>
+	<remarks>支持中文</remarks>
+</member><member name="M:MyDll.OtherFUN.获取子字符串(System.String,System.String)">
+	<summary>
+ 从母字符串中根据分隔符为标识提取各子字符串并返回子字符串
+ </summary>
+	<param name="母字符串">母字符串</param>
+	<param name="分隔符">分隔符，支持中文且多个字节</param>
+	<returns>子字符串数组</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.OxByteStrToByteArray(System.String)">
+	<summary>
+ 将0x和,组成的字符串转为数值型
+ </summary>
+	<param name="字符串"></param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.ByteArrayTo0xByteStr(System.Byte[])">
+	<summary>
+ 将字节数组 转 0x字符串
+ </summary>
+	<param name="bytearr">字节数组</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.OtherFUN.JSON_Decode(System.Byte[],System.Int32,System.Collections.ArrayList@,System.Collections.ArrayList@)">
+	<summary>
+ 一级JSON对象字符串解码，支持中文
+ {"段名1":"段值1","段名2":"段值2"}
+ </summary>
+	<param name="JsonData">JSON字节数组首地址</param>
+	<param name="JsonDataLen">字节长度</param>
+	<param name="DName">段名保存空间</param>
+	<param name="DValue">段值保存空间</param>
+	<returns>大等于0:已解码的字节长度，-1:语法错误 </returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.FileOPR.GetFileData(System.String,System.Byte[]@,System.Int32)">
+	<summary>
+ 获取指定绝对路径下的文件的数据
+ </summary>
+	<param name="FullFileName">全文件名---如(F:\abc\def.txt)</param>
+	<param name="FileDataSave">文件字节数据存放的首地址</param>
+	<param name="FileDataSaveLong">预读取字节数据的长度，单位:字节,取值范围:大等于0  为0时可以提前结束读取数据操作</param>
+	<returns>
+ 小于0:表示文件不存在或获取失败  
+ 大等于0:表示获取文件数据的字节数
+ </returns>
+	<remarks>
+ 如果首次获取文件数据，则会自动打开文件，如果非首次获取文件数据，则会紧接上次获取之后的位置获取新的文件数据，直至完成 
+ </remarks>
+</member><member name="M:MyDll.FileOPR.GetFileData(System.String,System.UInt64,System.Byte[]@,System.Int32)">
+	<summary>
+ 获取从指定绝对路径下的文件的偏移地址起的数据
+ </summary>
+	<param name="FullFileName">全文件名---如(F:\abc\def.txt)</param>
+	<param name="Offset">偏移位置，从0开始算，单位字节</param>
+	<param name="FileDataSave">文件字节数据存放的首地址</param>
+	<param name="FileDataSaveLong">预读取字节数据的长度，单位:字节,取值范围:大等于0  为0时可以提前结束读取数据操作</param>
+	<returns>
+ 小于0:表示文件不存在或获取失败  
+ 大等于0:表示获取文件数据的字节数
+ </returns>
+	<remarks>
+ 如果首次获取文件数据，则会自动打开文件，如果非首次获取文件数据，则会从偏移位置起获取指定长度的文件数据
+ </remarks>
+</member><member name="M:MyDll.FileOPR.DataSaveFile(System.String,System.Byte[],System.Int32,System.Boolean)">
+	<summary>
+ 将数据写到指定绝对路径的文件中
+ </summary>
+	<param name="FullFileName">预写入的文件所在的全文件名</param>
+	<param name="FileDataSave">预写入字节数据的首地址</param>
+	<param name="FileDataSaveLong">写入的长度，单位:字节 取值范围&gt;=0  为0时，可以结束本文件的写入</param>
+	<param name="OverWrite">True:表示覆盖写入  False:表示添加写入</param>
+	<returns>
+ 小于0:表示写入失败
+ 大等于0:表示实际写入的字节数
+ </returns>
+	<remarks>
+ 首次写入如果文件不存在，则会自动创建文件，并将数据写入
+ 非首次写入，则自动将数据紧接着上次写完的位置上写入
+ </remarks>
+</member><member name="M:MyDll.FileOPR.CheckFileExist(System.String)">
+	<summary>
+ 检查文件是否存在
+ </summary>
+	<param name="FullFileName">待检查文件的全文件名(路径+文件名+扩展名)</param>
+	<returns>
+ True:表示文件存在
+ False:表示文件不存在
+ </returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.FileOPR.GetFileSize(System.String)">
+	<summary>
+ 获取文件的大小，单位：字节
+ </summary>
+	<param name="FullFileName">待获取文件大小的全文件名(路径+文件名+扩展名)</param>
+	<returns>
+ 小于0表示文件不存在 或 获取失败
+ 大等于0表示文件的字节数
+ </returns>
+	<remarks></remarks>
+</member><member name="T:MyDll.FileOPR">
+	<summary>
+ 文件操作库
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.IniOPR.GetSectionNamesFormINI(System.String)">
+	<summary>
+ 获取所有段名
+ </summary>
+	<param name="iniPath">ini文件全文件名</param>
+	<returns>段名字符串组</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.IniOPR.GetKeyNamesFormINI(System.String,System.String)">
+	<summary>
+ 获取指定段名下的所有键名
+ </summary>
+	<param name="sectionName">指定段名</param>
+	<param name="iniPath">ini文件全文件名</param>
+	<returns>键名字符串组</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.IniOPR.GetIntFromINI(System.String,System.String,System.Int32,System.String)">
+	<summary>
+ 从INI配置文件中获取类型为Int的配置项的值
+ (段名或键名 对象不存在时返回默认值)
+ </summary>
+	<param name="sectionName">段名</param>
+	<param name="keyName">键名</param>
+	<param name="defaultValue">默认值</param>
+	<param name="iniPath">ini文件全文件名</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.IniOPR.GetStrFromINI(System.String,System.String,System.String,System.String)">
+	<summary>
+ 从INI配置文件中获取类型为string的配置项的值
+ (段名或键名 对象不存在时返回默认值)
+ </summary>
+	<param name="sectionName">段名</param>
+	<param name="keyName">键名</param>
+	<param name="defaultValue">默认值</param>
+	<param name="iniPath">ini文件全文件名</param>
+	<returns>获取到的字符串</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.IniOPR.WriteStrINI(System.String,System.String,System.String,System.String)">
+	<summary>
+ 向INI配置文件中写入类型为string的配置项的值
+ (段名或键名或ini文件不存在 会自动建立段名、键名、ini文件)
+ </summary>
+	<param name="sectionName">段名</param>
+	<param name="keyName">键名</param>
+	<param name="setValue">设置值</param>
+	<param name="iniPath">ini文件全文件名</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="E:MyDll.ServerTCP.ReceClientDataEvent">
+	<summary>
+ 接收到客户端传来的数据事件
+ </summary>
+	<param name="IP">客户端的IP地址</param>
+	<param name="Port">客户端的端口号</param>
+	<param name="ReceData">接收到字节数据的首地址</param>
+	<param name="DataCount">字节数据的长度，单位:字节</param>
+	<remarks></remarks>
+</member><member name="E:MyDll.ServerTCP.ClientCloseLinkEvent">
+	<summary>
+ 客户端关闭连接事件
+ </summary>
+	<param name="IP">客户端IP地址</param>
+	<param name="Port">客户端端口号</param>
+	<remarks></remarks>
+</member><member name="E:MyDll.ServerTCP.ClientLinkEvent">
+	<summary>
+ 客户端已连接事件
+ </summary>
+	<param name="IP">客户端IP地址</param>
+	<param name="Port">客户端端口号</param>
+	<remarks></remarks>
+</member><member name="E:MyDll.ServerTCP.SeverCloseListenEvent">
+	<summary>
+ 服务器关闭侦听事件(侦听线程异常事件)
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.ServerTCP.OpenSeverListen(System.String,System.UInt32,System.UInt32,System.UInt32)">
+	<summary>
+ 启动服务端的侦听
+ </summary>
+	<param name="IP">本机IP地址--如（"192.168.1.2"）</param>
+	<param name="Port">侦听端口号--如（8080）</param>
+	<param name="UserNum">支持客户端连接数</param>
+	<param name="TimeOut">服务器未通讯超时值，单位:毫秒，0表示关闭该功能 大于0表示在规定的时间内没有数据流动，则服务器自动切断与客户的连接</param>
+	<returns>True:表示启动侦听成功  False:表示启动侦听失败</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ServerTCP.OpenSeverListen(System.UInt32,System.UInt32,System.UInt32)">
+	<summary>
+ 启动服务端的侦听(自动获取本机IP地址)
+ </summary>
+	<param name="Port">侦听端口号--如（8080）</param>
+	<param name="UserNum">支持客户端连接数</param>
+	<param name="TimeOut">服务器未通讯超时值，单位:毫秒，0表示关闭该功能 大于0表示在规定的时间内没有数据流动，则服务器自动切断与客户的连接</param>
+	<returns>True:表示启动侦听成功  False:表示启动侦听失败</returns>
+	<remarks>如果存在多个IP地址 或 获取IP地址失败，将返回False</remarks>
+</member><member name="M:MyDll.ServerTCP.ServerSendData(System.String,System.String,System.Byte[])">
+	<summary>
+ 服务端发送数据(只能给和服务端连接上的客户端发送数据)
+ </summary>
+	<param name="IP">客户端IP地址--如（"192.168.1.2"）</param>
+	<param name="Port">客户端端口--如（8080）</param>
+	<param name="SendData">发送字节数据的首地址，注意数组长度应小于65536个字节</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ServerTCP.CloseServerListen">
+	<summary>
+ 关闭服务端侦听(退出服务端侦听)
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.ServerTCP.CloseClientLink(System.String,System.String,System.String)">
+	<summary>
+ 断开指定客户端的连接
+ </summary>
+	<param name="IP">客户端IP地址--如（"192.168.1.2"）</param>
+	<param name="Port">客户端端口--如（8080）</param>
+	<param name="Inf">发给客户端的信息，注意:该信息会在断开之前发送给客户端</param>
+	<remarks></remarks>
+</member><member name="T:MyDll.ServerTCP">
+	<summary>
+ TCP服务端通讯协议库
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.#ctor(System.UInt32)">
+	<summary>
+ 实例化缓存
+ </summary>
+	<param name="bufsize"></param>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.BufferReset">
+	<summary>
+ 缓存复位
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.BufferWrite(System.Byte[],System.UInt32)">
+	<summary>
+ 写缓存
+ </summary>
+	<param name="wd">待写数组</param>
+	<param name="wl">待写字节数</param>
+	<returns>实际写入的字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.BufferRead(System.Boolean,System.Byte[]@,System.UInt32)">
+	<summary>
+ 读缓存
+ </summary>
+	<param name="rm">True直读 False预读</param>
+	<param name="rd">读到数据存放地址</param>
+	<param name="rl">待读取字节数</param>
+	<returns>实际读到的字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.BufferReadPM(System.UInt32)">
+	<summary>
+ 读指针后移
+ </summary>
+	<param name="rpm">预后移字节数</param>
+	<returns>实际后移字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.BufferUserByteSize">
+	<summary>
+ 获取缓存有效字节数
+ </summary>
+	<returns>返回缓存里的有效字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferOPR.BufferFreeByteSize">
+	<summary>
+ 获取缓存有效空闲字节数
+ </summary>
+	<returns>返回缓存有效空闲字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ExcelDataBaseOPR.WriteExcelOpr(System.String,System.String,System.String[0:,0:])">
+	<summary>
+ 写Excel文件操作
+ </summary>
+	<param name="excelfullname">excel全文件名</param>
+	<param name="tablename">excel里的页名</param>
+	<param name="strarr">待写入的段名和段值二维数组</param>
+	<returns></returns>
+	<remarks>如果excel不存在，则新建一个；数组中道行数据需要为段名，接着可以有多行段值</remarks>
+</member><member name="M:MyDll.BufferMROPR.#ctor(System.UInt32)">
+	<summary>
+ 实例化缓存
+ </summary>
+	<param name="bufsize"></param>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferMROPR.BufferReset(System.UInt32)">
+	<summary>
+ 缓存复位
+ </summary>
+	<param name="rp">复位读指针号</param>
+	<returns>True表示复位成功 False表示指针号不存在或复位失败</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferMROPR.BufferRegNewReadPoint">
+	<summary>
+ 注册新的读指针
+ </summary>
+	<returns>返回读指针号</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferMROPR.BufferWrite(System.Byte[],System.UInt32)">
+	<summary>
+ 写缓存
+ </summary>
+	<param name="wd">待写数组</param>
+	<param name="wl">待写字节数</param>
+	<returns>实际写入的字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferMROPR.BufferRead(System.UInt32,System.Boolean,System.Byte[]@,System.UInt32)">
+	<summary>
+ 读缓存
+ </summary>
+	<param name="rp">读指针号</param>
+	<param name="rm">True直读 False预读</param>
+	<param name="rd">读到数据存放地址</param>
+	<param name="rl">待读取字节数</param>
+	<returns>实际读到的字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.BufferMROPR.BufferReadPM(System.UInt32,System.UInt32)">
+	<summary>
+ 读指针后移
+ </summary>
+	<param name="rp">读指针号</param>
+	<param name="rpm">预后移字节数</param>
+	<returns>实际后移字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.InterIPMACClass.获取本机IP地址">
+	<summary>
+ 获取本机IP地址
+ </summary>
+	<returns>返回为""表示获取失败，其他字符串则为IP地址</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.InterIPMACClass.IPV4地址校验(System.String)">
+	<summary>
+ IP地址校验
+ </summary>
+	<param name="IP">待校验IP地址--如（"192.168.1.2"）</param>
+	<returns>False:非法IP地址格式  True:合法IP地址格式</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.InterIPMACClass.IPV4地址串转IPV4地址(System.String)">
+	<summary>
+ IPV4的字符串 转 数值
+ </summary>
+	<param name="IP">IP地址串</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.InterIPMACClass.IPV4地址转IPV4地址串(System.Int32[])">
+	<summary>
+ IPV4的地址转IPV4字符串
+ </summary>
+	<param name="IP">IP地址</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.InterIPMACClass.端口号校验(System.String)">
+	<summary>
+ 端口号校验(字符串型端口号 )
+ </summary>
+	<param name="端口号">待校验字符串型端口</param>
+	<returns>False:非法端口号  True:合法端口号</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.InterIPMACClass.端口号校验(System.UInt32)">
+	<summary>
+ 端口号校验(数值型端口号)
+ </summary>
+	<param name="端口号">待校验数值型端口</param>
+	<returns>False:非法端口号  True:合法端口号</returns>
+	<remarks></remarks>
+</member><member name="T:MyDll.InterIPMACClass">
+	<summary>
+ 内部IP地址信息的功能类，外部是看不见的
+ </summary>
+	<remarks></remarks>
+</member><member name="T:MyDll.AccessDataBaseOPR">
+	<summary>
+ Access数据库操作
+ </summary>
+	<remarks></remarks>
+</member><member name="T:MyDll.InterTCPServerClass">
+	<summary>
+ 内部TCP服务端的功能类，外部是看不见的
+ </summary>
+	<remarks></remarks>
+</member><member name="P:MyDll.My.Resources.Resources.ResourceManager">
+	<summary>
+  返回此类使用的缓存的 ResourceManager 实例。
+</summary>
+</member><member name="P:MyDll.My.Resources.Resources.Culture">
+	<summary>
+  使用此强类型资源类，为所有资源查找
+  重写当前线程的 CurrentUICulture 属性。
+</summary>
+</member><member name="T:MyDll.My.Resources.Resources">
+	<summary>
+  一个强类型的资源类，用于查找本地化的字符串等。
+</summary>
+</member><member name="E:MyDll.ClientTCP.ClientReceDataEvent">
+	<summary>
+ 接收到服务端传来数据的事件
+ </summary>
+	<param name="SaveData">字节数据首地址</param>
+	<param name="DataCount">字节数据长度，单位：字节</param>
+	<remarks></remarks>
+</member><member name="E:MyDll.ClientTCP.DisConnectEvent">
+	<summary>
+ 断开事件
+ </summary>
+	<remarks></remarks>
+</member><member name="E:MyDll.ClientTCP.ConnectEvent">
+	<summary>
+ 连上事件
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.ClientSendData(System.String,System.UInt32,System.Byte[])">
+	<summary>
+ 客户端发送数据的功能函数(可自动连接服务器)
+ </summary>
+	<param name="IP">服务器的IP地址--如（"192.168.1.2"）</param>
+	<param name="Port">服务器的通信端口--如（8080）</param>
+	<param name="SendData">待发送数据数组，字节数据长度不可大于65535 </param>
+	<returns>小于0表示发送错误 或 服务器不存在  大于0的为实际的发送字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.ClientSendData(System.Byte[])">
+	<summary>
+ 客户端发送数据
+ </summary>
+	<param name="SendData">待发送数据数组，字节数据长度不可大于65535</param>
+	<returns>小于0表示发送错误 或 服务器不存在  大于0的为实际的发送字节数</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.ClientSendData(System.Byte[],System.UInt32)">
+	<summary>
+ 客户端发送数据
+ </summary>
+	<param name="SendData">待发送数据数组，字节数据长度不可大于65535</param>
+	<param name="SDL">发送字节数</param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.NonBlockConnectServer(System.String,System.UInt32)">
+	<summary>
+ 非阻塞型连接服务器
+ </summary>
+	<param name="IP"></param>
+	<param name="Port"></param>
+	<returns></returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.ConnectServer(System.String,System.UInt32)">
+	<summary>
+ 阻塞型连接服务器
+ </summary>
+	<param name="IP">服务器的IP地址--如（"192.168.1.2"）</param>
+	<param name="Port">服务器的通信端口--如（8080）</param>
+	<returns>True:连接服务器成功 False:连接服务器失败</returns>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.StopConnect">
+	<summary>
+ 停止正在连接的操作
+ </summary>
+	<remarks></remarks>
+</member><member name="M:MyDll.ClientTCP.ClientClose">
+	<summary>
+ 断开连接
+ </summary>
+	<remarks></remarks>
+</member><member name="T:MyDll.ClientTCP">
+	<summary>
+ TCP客户端通讯协议库
+ </summary>
+	<remarks></remarks>
+</member>
+</members>
+</doc>

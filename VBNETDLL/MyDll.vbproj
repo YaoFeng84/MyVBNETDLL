@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{EECA7830-1B08-44BD-80F5-1C2478C8A3C2}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>MyDll</RootNamespace>
+    <AssemblyName>MyDll</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>MyDll.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>MyDll.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ADODB, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Debug\ADODB.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Ionic.Zip, Version=1.9.1.8, Culture=neutral, PublicKeyToken=edbe51ad942a3f5c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Ionic.Zip.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Word, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="ThoughtWorks.QRCode, Version=1.0.4510.26573, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Release\ThoughtWorks.QRCode.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DllINF.vb" />
+    <Compile Include="操作面板类\参数操作面板\ParaPanelOPR.vb" />
+    <Compile Include="操作面板类\参数操作面板\PassWordCheckPanelForm.Designer.vb">
+      <DependentUpon>PassWordCheckPanelForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="操作面板类\参数操作面板\PassWordCheckPanelForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="操作面板类\数据流显示面板\DataStreamPanelForm.Designer.vb">
+      <DependentUpon>DataStreamPanelForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="操作面板类\数据流显示面板\DataStreamPanelForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="内部功能类\IPSelect.Designer.vb">
+      <DependentUpon>IPSelect.vb</DependentUpon>
+    </Compile>
+    <Compile Include="内部功能类\IPSelect.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="参数操作类\Modbus协议参数操作\ModbusParaOPR.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\ParaOPR.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\RParaOPR.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\ParaLanguage.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\ParaTabPage_Base.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\本地参数操作类\LocalParaOPR.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\LocalPara.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\LocalPara_W.Designer.vb">
+      <DependentUpon>LocalPara_W.vb</DependentUpon>
+    </Compile>
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\LocalPara_W.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\PassWordInput.Designer.vb">
+      <DependentUpon>PassWordInput.vb</DependentUpon>
+    </Compile>
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\PassWordInput.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\远程参数操作类\RemoteParaOPR_B.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\RemoteParaOPR_W.Designer.vb">
+      <DependentUpon>RemoteParaOPR_W.vb</DependentUpon>
+    </Compile>
+    <Compile Include="参数操作类\常规本地远程参数操作\RemoteParaOPR_W.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\远程操作相关\RemotePara_ATCmdDecode.vb" />
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\远程参数操作类\RemoteParaOPR_B_NIR.vb" />
+    <Compile Include="命令解析类\CommandDecoding.vb" />
+    <Compile Include="命令解析类\Master_ModBusOPR.vb" />
+    <Compile Include="命令解析类\Master_ModBusOPR_V2.vb" />
+    <Compile Include="操作记录类\OperationRecordsOPR.vb" />
+    <Compile Include="操作面板类\参数操作面板\ParaPanel_BackOPR.vb" />
+    <Compile Include="操作面板类\参数操作面板\ParaPanel_TypeDefOPR.vb" />
+    <Compile Include="操作面板类\参数操作面板\ParaPanelForm.Designer.vb">
+      <DependentUpon>ParaPanelForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="操作面板类\参数操作面板\ParaPanelForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="操作面板类\参数操作面板\ParaPanel_FrontOPR.vb" />
+    <Compile Include="操作面板类\参数操作面板\PassWordPanelForm.Designer.vb">
+      <DependentUpon>PassWordPanelForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="操作面板类\参数操作面板\PassWordPanelForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="操作面板类\数据流显示面板\DataStreamPanelOPR.vb" />
+    <Compile Include="操作面板类\比较测试操作面板\CompareTestPanelForm.Designer.vb">
+      <DependentUpon>CompareTestPanelForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="操作面板类\比较测试操作面板\CompareTestPanelForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="操作面板类\比较测试操作面板\CompareTestPanelOPR.vb" />
+    <Compile Include="文件更新传输类\FileUpdateTrans.vb" />
+    <Compile Include="文件更新传输类\FileUpdateTrans_S.vb" />
+    <Compile Include="文件类\FolderOPR.vb" />
+    <Compile Include="文件类\ProcessOPR.vb" />
+    <Compile Include="文件类\XmlParaOPR.vb" />
+    <Compile Include="星谷项目\Starmach_NetPrint_ProtocolDecode.vb" />
+    <Compile Include="星谷项目\Starmach_UpdateFileOPR.vb" />
+    <Compile Include="杂项类\CmdRunOPR.vb" />
+    <Compile Include="杂项类\LanguageIdOPR.vb" />
+    <Compile Include="杂项类\MsgBoxOPR.Designer.vb">
+      <DependentUpon>MsgBoxOPR.vb</DependentUpon>
+    </Compile>
+    <Compile Include="杂项类\MsgBoxOPR.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="杂项类\SystemOPR.vb" />
+    <Compile Include="杂项类\TimerOPR.vb" />
+    <Compile Include="检查更新类\CheckUpdateCnfOPR.vb" />
+    <Compile Include="文件更新传输类\FileUpdateTrans_C.vb" />
+    <Compile Include="检查更新类\ToolOPR.vb" />
+    <Compile Include="旧的不维护\USB类\SingleUSBOPR.vb" />
+    <Compile Include="二维码类\QRcodeOPR.vb" />
+    <Compile Include="内部功能模块\InterCppAPI.vb" />
+    <Compile Include="内部功能模块\TestC.vb" />
+    <Compile Include="旧的不维护\参数操作相关\ParaOPR2.vb" />
+    <Compile Include="打印机类\PrinterOPR.vb" />
+    <Compile Include="杂项类\JsonOPR.vb" />
+    <Compile Include="杂项类\StrCode.vb" />
+    <Compile Include="缓存类\DataQueueOPR.vb" />
+    <Compile Include="通信接口类\串口类\SerialOPR.vb" />
+    <Compile Include="旧的不维护\网络通信相关\TCPChannel.vb" />
+    <Compile Include="解压缩类\ZipOPR.vb" />
+    <Compile Include="办公类\WordOPR.vb" />
+    <Compile Include="旧的不维护\参数操作相关\ParaOPR1.Designer.vb">
+      <DependentUpon>ParaOPR1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="旧的不维护\参数操作相关\ParaOPR1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="文件类\IniOPR.vb" />
+    <Compile Include="旧的不维护\缓存类\BufferMROPR.vb" />
+    <Compile Include="缓存类\BufferOPR.vb" />
+    <Compile Include="通信接口类\打印机USB类\PrinterUSB.vb" />
+    <Compile Include="通信接口类\网络类\ClientHTTP.vb" />
+    <Compile Include="通信接口类\网络类\NetOther.vb" />
+    <Compile Include="通信接口类\网络类\TCP.vb" />
+    <Compile Include="旧的不维护\网络通信相关\UDP_Old.vb" />
+    <Compile Include="旧的不维护\网络通信相关\UDP3.vb" />
+    <Compile Include="办公类\ExcelOPR.vb" />
+    <Compile Include="内部功能类\InterIPMACClass.vb" />
+    <Compile Include="旧的不维护\网络通信相关\InterTCPServerClass.vb" />
+    <Compile Include="字节操作类\ByteOPR.vb" />
+    <Compile Include="数据库类\AccessDataBaseOPR.vb" />
+    <Compile Include="数据库类\ExcelDataBaseOPR.vb" />
+    <Compile Include="文件类\FileOPR.vb" />
+    <Compile Include="杂项类\OtherFUN.vb" />
+    <Compile Include="旧的不维护\网络通信相关\ServerTCP.vb" />
+    <Compile Include="旧的不维护\网络通信相关\ClientTCP.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="通信接口类\网络类\UDP.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="操作面板类\参数操作面板\PassWordCheckPanelForm.resx">
+      <DependentUpon>PassWordCheckPanelForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="操作面板类\数据流显示面板\DataStreamPanelForm.resx">
+      <DependentUpon>DataStreamPanelForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="内部功能类\IPSelect.resx">
+      <DependentUpon>IPSelect.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="操作面板类\参数操作面板\ParaPanelForm.resx">
+      <DependentUpon>ParaPanelForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="操作面板类\参数操作面板\PassWordPanelForm.resx">
+      <DependentUpon>PassWordPanelForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="操作面板类\比较测试操作面板\CompareTestPanelForm.resx">
+      <DependentUpon>CompareTestPanelForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="旧的不维护\参数操作相关\ParaOPR1.resx">
+      <DependentUpon>ParaOPR1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\LocalPara_W.resx">
+      <DependentUpon>LocalPara_W.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\本地操作相关\PassWordInput.resx">
+      <DependentUpon>PassWordInput.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="参数操作类\常规本地远程参数操作\RemoteParaOPR_W.resx">
+      <DependentUpon>RemoteParaOPR_W.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="杂项类\MsgBoxOPR.resx">
+      <DependentUpon>MsgBoxOPR.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Compile Include="参数操作类\常规本地远程参数操作\内部基础类\自身内部基础类\ParaTabPage.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="ADOX">
+      <Guid>{00000600-0000-0010-8000-00AA006D2EA4}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\ADODB.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\保存.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\设置图标.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Switch.png" />
+    <Content Include="文件更新传输类\说明.txt" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

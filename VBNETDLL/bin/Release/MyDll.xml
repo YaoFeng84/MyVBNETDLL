@@ -1,0 +1,3699 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+MyDll
+</name>
+</assembly>
+<members>
+<member name="T:MyDll.My.Resources.Resources">
+<summary>
+  一个强类型的资源类，用于查找本地化的字符串等。
+</summary>
+</member>
+<member name="P:MyDll.My.Resources.Resources.ResourceManager">
+<summary>
+  返回此类使用的缓存的 ResourceManager 实例。
+</summary>
+</member>
+<member name="P:MyDll.My.Resources.Resources.Culture">
+<summary>
+  使用此强类型资源类，为所有资源查找
+  重写当前线程的 CurrentUICulture 属性。
+</summary>
+</member>
+<member name="P:MyDll.My.Resources.Resources.保存">
+<summary>
+  查找 System.Drawing.Bitmap 类型的本地化资源。
+</summary>
+</member>
+<member name="P:MyDll.My.Resources.Resources.设置图标">
+<summary>
+  查找类似于 (图标) 的 System.Drawing.Icon 类型的本地化资源。
+</summary>
+</member>
+<member name="M:MyDll.DllINF.GetDllFullName">
+ <summary>
+ 获取本Dll的全文件名
+ </summary>
+ <returns>全文件名</returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanelOPR.Para_WriteParaEvent">
+ <summary>
+ 参数写事件
+ </summary>
+ <param name="tabname">表名</param>
+ <param name="paraname">参数名数组</param>
+ <param name="paravalue">参数值数组</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanelOPR.Para_ReadParaEvent">
+ <summary>
+ 参数读事件
+ </summary>
+ <param name="tabname">表名</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanelOPR.Para_RestoreParaEvent">
+ <summary>
+ 恢复出厂值事件
+ </summary>
+ <param name="tabname">表名</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanelOPR.Para_FunKeyClickEvent">
+ <summary>
+ 功能键点击事件
+ </summary>
+ <param name="tabname">表名</param>
+ <param name="fn">功能键索引号(从0开始)</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanelOPR.Para_GetPsWdStructInfoEvent">
+ <summary>
+ 获取密码窗体结构信息事件
+ </summary>
+ <param name="si">返回结构信息对象</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanelOPR.Scan_ScanSignalsSwitchEvent">
+ <summary>
+ 扫描信号开关事件
+ </summary>
+ <param name="tabname">表名</param>
+ <param name="switchflag">True:开始扫描  False:停止扫描</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.OutParaPanel">
+ <summary>
+ 输出参数面板
+ </summary>
+ <returns>返回Panel对象</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.SetStructInfo(MyDll.ParaPanel_TypeDefOPR.FormStructType,System.Boolean)">
+ <summary>
+ 设置主窗体结构信息接口
+ </summary>
+ <param name="si">主窗体结构信息对象</param>
+ <param name="refresh">刷新(True:刷新 False:不刷新)</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.SetStructInfo(MyDll.ParaPanel_TypeDefOPR.ParaStructType,System.Boolean)">
+ <summary>
+ 设置参数窗体结构信息接口
+ </summary>
+ <param name="si">参数窗体结构信息对象</param>
+ <param name="refresh">刷新(True:刷新 False:不刷新)</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.SetStructInfo(MyDll.ParaPanel_TypeDefOPR.ScanfStructType,System.Boolean)">
+ <summary>
+ 设置扫描窗体结构信息接口
+ </summary>
+ <param name="si">扫描窗体结构信息对象</param>
+ <param name="refresh">刷新(True:刷新 False:不刷新)</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.SetParaTableInfo(System.String,System.String,MyDll.ParaPanel_TypeDefOPR.ParaItemType[])">
+ <summary>
+ 设置参数表接口
+ </summary>
+ <param name="tablename">表名</param>
+ <param name="tabletype">表类型</param>
+ <param name="parai">参数项信息对象</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.SetScanTableInfo(System.String,System.String,System.String,MyDll.ParaPanel_TypeDefOPR.ScanfItemType[])">
+ <summary>
+ 设置扫描表接口
+ </summary>
+ <param name="tablename">表名</param>
+ <param name="tabletype">表类型</param>
+ <param name="runflag">运行标志(True:继续运行 False:停止运行)</param>
+ <param name="parai">扫描项信息对象</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.DisplayTipInfo(System.String)">
+ <summary>
+ 显示提示信息窗口
+ </summary>
+ <param name="infostr">提示信息</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.PanelEnable(System.Boolean)">
+ <summary>
+ 面板使能设置接口
+ </summary>
+ <param name="bool">True:使能 False:禁能</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanelOPR.SelectPanel(System.Int32)">
+ <summary>
+ 选择面板(用于开发时，直接显示对应面板的内容)
+ </summary>
+ <param name="pn"></param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PassWordCheckPanelForm.SetStruct(MyDll.ParaPanel_TypeDefOPR.PaWdStructType,System.Boolean,System.String,System.Int32)">
+ <summary>
+ 设置结构信息
+ </summary>
+ <param name="si">结构信息对象</param>
+ <param name="refresh">True:刷新 False:不刷新</param>
+ <param name="oldpw">旧密码</param>
+ <param name="rn">行索引号</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ModbusParaOPR.LoadStatusParaFromFile(System.String)">
+ <summary>
+ 加载状态参数
+ </summary>
+ <param name="ffn">全文件名</param>
+ <returns>Nothing:表示加载失败 或 某个参数异常  其他:加载正常，返回GenFunParaTypeDef数组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ModbusParaOPR.LoadFunKeyParaFromFile(System.String)">
+ <summary>
+ 加载功能键参数
+ </summary>
+ <param name="ffn">全文件名</param>
+ <returns>Nothing:表示加载失败 或 某个参数异常  其他:加载正常，返回GenFunParaTypeDef数组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ModbusParaOPR.LoadGenParaFromFile(System.String)">
+ <summary>
+ 加载通用参数
+ </summary>
+ <param name="ffn">全文件名</param>
+ <returns>Nothing:表示加载失败 或 某个参数异常  其他:加载正常，返回GenFunParaTypeDef数组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ModbusParaOPR.StrUpdate(MyDll.ModbusParaOPR.GenFunParaTypeDef@,System.String)">
+ <summary>
+ 将输入的字符串，更新到GenFunParaTypeDef结构体里的参数值Value 和 参数值码ValueCode
+ </summary>
+ <param name="dp">更新目标的GenFunParaTypeDef结构体</param>
+ <param name="valuestr">待写入的字符串</param>
+ <returns>返回空""表示OK，返回字符串有内容，表示异常</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ModbusParaOPR.DataUpdate(MyDll.ModbusParaOPR.GenFunParaTypeDef@,System.UInt16[])">
+ <summary>
+ 将输入的字节数据， 更新到GenFunParaTypeDef结构体里的参数值Value 和 参数值码ValueCode
+ </summary>
+ <param name="dp">更新目标的GenFunParaTypeDef结构体</param>
+ <param name="codebyte">待更新的字符串</param>
+ <returns>False:更新失败 True:更新成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ModbusParaOPR.GetByteArrarFromStr(System.String)">
+ <summary>
+ 从起止为两个尖括号的字符串中将十六进制转为字节数组
+ </summary>
+ <param name="str">字符串</param>
+ <returns>返回字节数组</returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaOPR.OutputDataEvent">
+ <summary>
+ 输出数据事件
+ </summary>
+ <param name="dp">数据首地址</param>
+ <param name="dl">数据字节数</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaOPR.RequestCheckIDEvent">
+ <summary>
+ 请求检查ID事件
+ </summary>
+ <param name="ids">提供的ID</param>
+ <param name="result">返回检查结果:True为正确ID False为错误ID</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaOPR.ModifyParaSuccessEvent">
+ <summary>
+ 修改(远程、本地、(写、恢复出厂值))参数成功事件
+ </summary>
+ <param name="tabname">修改的表名</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.#ctor(MyDll.LocalParaOPR.LocalParaType)">
+ <summary>
+ 实例化
+ </summary>
+ <param name="lpt">参数源数据</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.GetParaValue(System.String,System.String)">
+ <summary>
+ 获取参数值---代码操作
+ </summary>
+ <param name="tname">参数所在的表名</param>
+ <param name="pname">待获取的参数名</param>
+ <returns>获取到的参数值</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.SetParaValue(System.String,System.String,System.String)">
+ <summary>
+ 设置参数值---代码操作
+ </summary>
+ <param name="tname">参数所在的表名</param>
+ <param name="pname">待设置的参数名</param>
+ <param name="pvalue">待设置的参数值</param>
+ <returns>返回OK表示设置成功 其他表示设置失败信息</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.SetDefaultValue(System.String)">
+ <summary>
+ 将指定表的所有参数恢复出厂值---代码操作
+ </summary>
+ <param name="tname">待恢复出厂值的表名</param>
+ <returns>OK表示恢复成功 其他表示恢复失败信息</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.SetDefaultValue(System.String,System.String)">
+ <summary>
+ 将指定表的指定参数恢复出厂值---代码操作
+ </summary>
+ <param name="tname">待恢复出厂值的表名</param>
+ <param name="paraname">待恢复出厂值的参数名</param>
+ <returns>OK表示恢复成功 其他表示恢复失败信息</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.InputLocalParaFromFile(System.String)">
+ <summary>
+ 从文件导入到本地参数
+ </summary>
+ <param name="ffn">待导入的全文件名</param>
+ <returns>小于0:文件名未找到 或 不存在，其他值:导入成功参数的个数</returns>
+ <remarks>导入参数专用</remarks>
+</member>
+<member name="M:MyDll.ParaOPR.DisplayParaWindows">
+ <summary>
+ 触发显示本地参数操作的UI窗口---用户操作
+ 显示所有空密码的参数表
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.DisplayParaWindows(System.String[])">
+ <summary>
+ 显示指定名称的参数表
+ </summary>
+ <param name="tablename">待显示的表名</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.InputData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 远程参数操作【后端】的输入数据接口
+ </summary>
+ <param name="rp">数据首地址</param>
+ <param name="offset">有效数据偏移首地址的字节数</param>
+ <param name="rl">有效数据的字节数</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR.EnableRemoteParaOpr(System.UInt32,System.UInt32)">
+ <summary>
+ 启动远程参数后台功能
+ </summary>
+ <param name="size">最大缓存字节数(要大于一条完整指令，大等于50K)</param>
+ <param name="sec">缓存自动清空最大秒数(一般用在网络环境较差时，该值要大点，大于0)</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.RParaOPR.InputData(System.Byte[],System.Byte,System.UInt32)">
+ <summary>
+ 远程参数操作【后端】的输入数据接口
+ </summary>
+ <param name="rp">数据首地址</param>
+ <param name="offset">有效数据偏移首地址的字节数</param>
+ <param name="rl">有效数据的字节数</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaTabPage_Base.ZhuanYi_StringToByte(System.String)">
+ <summary>
+ 字符串 转 ANSI的936编码(支持含有中文)
+ </summary>
+ <param name="str">>待转字符串</param>
+ <returns>转换后的字节组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaTabPage_Base.ParameterValidityVerification(MyDll.ParaTabPage_Base.IniParaStruct)">
+ <summary>
+ 校验指定的参数信息合法性
+ </summary>
+ <param name="para">待校验参数信息</param>
+ <returns>OK表示参数合法 其他值表示非法</returns>
+ <remarks>只关注para.ParaValue的值是否合法</remarks>
+</member>
+<member name="M:MyDll.ParaTabPage_Base.FirstStrZhuanYi(System.String@)">
+ <summary>
+ 将字符串中的首个字符进行处理，如果不是转义符/，则直接按936编码转为数组
+ 如果是转义符，则按/xhh进行转义(注：只识别x后的2个十六进制字符)
+ </summary>
+ <param name="strt">输入:待处理字符串 输出:剩字未处理字符串</param>
+ <returns>字节数组(Nothing:表示处理失败 非Nothing:表示处理成功)</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.GetParaValue(System.String,System.String)">
+ <summary>
+ 获取参数值------代码操作接口
+ </summary>
+ <param name="tname">参数所在的表名</param>
+ <param name="pname">参数名</param>
+ <returns>参数值，返回空表示获取失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.SetParaValue(System.String,System.String,System.String)">
+ <summary>
+ 设置参数值------代码操作接口
+ </summary>
+ <param name="tname">参数所在的表名</param>
+ <param name="pname">参数名</param>
+ <param name="pvalue">参数值</param>
+ <returns>"OK":设置成功 其他值:设置失败原因</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.SetDefaultValue(System.String)">
+ <summary>
+ 参数表恢复出厂值------代码操作接口
+ </summary>
+ <param name="tabname">待恢复出厂值的表名</param>
+ <returns>OK表示恢复成功 其他表示恢复失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.SetDefaultValue(System.String,System.String)">
+ <summary>
+ 参数恢复出厂值------代码操作接口
+ </summary>
+ <param name="tabname">表名</param>
+ <param name="paraname">待恢复出厂值的参数名</param>
+ <returns>OK表示恢复成功 其他表示恢复失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.InputParaFromFile(System.String)">
+ <summary>
+ 从文件导入参数
+ </summary>
+ <param name="ffn">全文件名</param>
+ <returns>小于0:表名和文件名找不到 其他值:导入成功的参数个数</returns>
+ <remarks>导入参数专用</remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.RefreshValue">
+ <summary>
+ 刷新同步参数
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.DisplayParaWindows">
+ <summary>
+ 显示参数操作UI窗口-----用户UI操作接口
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalParaOPR.DisplayParaWindows(System.String[])">
+ <summary>
+ 显示指定参数表的页面
+ </summary>
+ <param name="tablename">参数表</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.Refresh">
+ <summary>
+ 将内存中的所有参数表值刷新，即从ini文件中重新加载到内存
+ 当有通过UI操作参数后，需要通过调用这个刷新的来同步
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.OutLPT">
+ <summary>
+ 输出本地参数表
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.GetParaValue(System.String,System.String)">
+ <summary>
+ 根据指定的 表名，参数名，获取相关的参数值 
+ </summary>
+ <param name="tabname">表名</param>
+ <param name="paraname">参数名</param>
+ <returns>参数值(当前参数值 或 默认值(当前参值非法时))，返回空表示获取失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.SetParaValue(System.String,System.String,System.String)">
+ <summary>
+ 设置修改指定表中下指定参数名下的参数值
+ </summary>
+ <param name="tabname">表名</param>
+ <param name="paraname">参数名</param>
+ <param name="paravalue">参数值</param>
+ <returns>"OK":设置成功 其他值:设置失败原因</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.SetParaDefaultValue(System.String,System.String)">
+ <summary>
+ 将指定的参数表中的参数名恢复出厂值
+ </summary>
+ <param name="tabname">参数表</param>
+ <param name="paraname">参数名</param>
+ <returns>OK表示恢复成功 其他表示恢复失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.SetTableDefaultValue(System.String)">
+ <summary>
+ 指定参数表恢复出厂值
+ </summary>
+ <param name="tabname">参数表</param>
+ <returns>OK表示恢复成功 其他表示恢复失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.SetDefaultValue">
+ <summary>
+ 设置所有表都恢复出厂值
+ </summary>
+ <returns>OK表示恢复成功 其他表示恢复失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.LocalPara.InputParaValue(System.String)">
+ <summary>
+ 从文件中导入参数值
+ </summary>
+ <param name="ffn">全文件名</param>
+ <returns>小于0:文件名未找到 或不存在 其他值:导入成功的参数的个数</returns>
+ <remarks>导入参数专用</remarks>
+</member>
+<member name="M:MyDll.RemoteParaOPR_B.InBufferData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 模块输入缓存(从其他地方接收到的数据要传给本类时，则将数据放进这个缓存中)
+ </summary>
+ <param name="rp">字节数据空间首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="rl">待输入字节数</param>
+ <returns>实际写入到输入缓存的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.RemoteParaOPR_W.GetRemotePara">
+ <summary>
+ 启动获取远程参数接口
+ 注意：需要用UI线程来调用，其他非UI线程调用会导致BaseTimer启动不正常!!!
+ </summary>
+ <returns>True:启动获取成功 False:启动获取失败</returns>
+ <remarks>获取到远程参数后会自动开启一个参数操作的窗口UI</remarks>
+</member>
+<member name="M:MyDll.RemoteParaOPR_W.InBufferData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 模块输入缓存(从其他地方接收到的数据要传给本类时，则将数据放进这个缓存中)
+ </summary>
+ <param name="rp">字节数据空间首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="rl">待输入字节数</param>
+ <returns>实际写入到输入缓存的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.RemotePara_ATCmdDecode.InData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 输入数据接口
+ </summary>
+ <param name="dp"></param>
+ <param name="offset"></param>
+ <param name="dl"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.RemoteParaOPR_B_NIR.InBufferData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 模块输入缓存(从其他地方接收到的数据要传给本类时，则将数据放进这个缓存中)
+ </summary>
+ <param name="rp">字节数据空间首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="rl">待输入字节数</param>
+ <returns>实际写入到输入缓存的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CommandDecoding.ProtocolDecode(System.Byte[],System.UInt32)">
+ <summary>
+ 协议解码
+ </summary>
+ <param name="cd">待解码数组</param>
+ <param name="cl">待解码字节数</param>
+ <returns>
+ 大于0表示已解码字节数(意思是有识别到一条完整的命令及所含的数据) 
+ 小于0表示未能识别的字节数（意思是希望删除未能识别的字节数） 
+ 等于0等待更多数据（意思是有识别到命令，但是未完整，不要删除数据，要等更多的数据）
+ </returns>
+</member>
+<member name="M:MyDll.CommandDecoding.GetCmdValueStr(System.Byte[],System.UInt32,System.String)">
+ <summary>
+ 获取分隔符到回车之间的字符串
+ </summary>
+ <param name="dp">数组</param>
+ <param name="dl">字节数</param>
+ <param name="fg">分隔符，长度只能为1</param>
+ <returns>异常返回空，正常返回字符串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CommandDecoding.CmdAdapteResult(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 命令适配
+ </summary>
+ <param name="cd"></param>
+ <param name="cl"></param>
+ <param name="cmdintex"></param>
+ <returns>小于0:不适配，等于0:待更多数据，大于0:已适配的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.Master_ModBusOPR.OutputDataEvent">
+ <summary>
+ 输出数据事件
+ </summary>
+ <param name="dp">数据首地址</param>
+ <param name="offset">偏移字节量</param>
+ <param name="dl">数据字节数，输出实际字节量，输入处理字节量，小于0表示处理异常不要继续</param>
+ <remarks></remarks>
+</member>
+<member name="F:MyDll.Master_ModBusOPR.TimeOutMs">
+ <summary>
+ 超时毫秒数，为0时关闭超时
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:MyDll.Master_ModBusOPR.RetryNum">
+ <summary>
+ 重试次数
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:MyDll.Master_ModBusOPR.ModBusType">
+ <summary>
+ Modbus类型
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.ReadCoils(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读线圈
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.ReadDiscreteInputs(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读离散输入
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.ReadHoldingRegisters(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读保持寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.ReadInputRegisters(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读输入寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.WriteSingleCoil(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.Boolean,System.Int32@)">
+ <summary>
+ 阻塞型 写单线圈
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">True:表示ON  False:表示OFF</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.WriteSingleRegister(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 写单寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">写的值</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.WriteMultipleCoils(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.Boolean[],System.Int32@)">
+ <summary>
+ 阻塞型 写多线圈
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">写的值</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.WriteMultipleRegisters(MyDll.Master_ModBusOPR.ModbusProtocol,System.Byte,System.UInt16,System.UInt16[],System.Int32@)">
+ <summary>
+ 阻塞型 写多寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">写的值</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.StopRequist">
+ <summary>
+ 停止正在等待获取的操作
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.InputData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 输入数据接口
+ </summary>
+ <param name="dp">数据首地址</param>
+ <param name="offset">有效数据偏移首地址的字节数</param>
+ <param name="dl">有效数据的字节数</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.Modbus_RTU_Decoder(System.Byte[],System.Int32)">
+ <summary>
+ RTU解码
+ </summary>
+ <param name="dp">待解码数组</param>
+ <param name="dl">待解码字节数</param>
+ <returns>
+ 大于0表示已解码字节数(意思是有识别到一条完整的命令及所含的数据) 
+ 小于0表示未能识别的字节数（意思是希望删除未能识别的字节数） 
+ 等于0等待更多数据（意思是有识别到命令，但是未完整，不要删除数据，要等更多的数据）
+ </returns>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.Modbus_ASCii_Decoder(System.Byte[],System.Int32)">
+ <summary>
+ ASCii解码
+ </summary>
+ <param name="dpp"></param>
+ <param name="dl"></param>
+ <returns>
+ 大于0表示已解码字节数(意思是有识别到一条完整的命令及所含的数据) 
+ 小于0表示未能识别的字节数（意思是希望删除未能识别的字节数） 
+ 等于0等待更多数据（意思是有识别到命令，但是未完整，不要删除数据，要等更多的数据）
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.Modbus_TCPUDP_Decoder(System.Byte[],System.Int32)">
+ <summary>
+ TCPUDP解码
+ </summary>
+ <param name="dpp"></param>
+ <param name="dl"></param>
+ <returns>
+ 大于0表示已解码字节数(意思是有识别到一条完整的命令及所含的数据) 
+ 小于0表示未能识别的字节数（意思是希望删除未能识别的字节数） 
+ 等于0等待更多数据（意思是有识别到命令，但是未完整，不要删除数据，要等更多的数据）
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR.ModbusDecoder(System.Byte[],System.Int32)">
+ <summary>
+ 协议解码
+ </summary>
+ <param name="dp">待解码数组</param>
+ <param name="dl">待解码字节数</param>
+ <returns>
+ 大于0表示已解码字节数(意思是有识别到一条完整的命令及所含的数据) 
+ 小于0表示未能识别的字节数（意思是希望删除未能识别的字节数） 
+ 等于0等待更多数据（意思是有识别到命令，但是未完整，不要删除数据，要等更多的数据）
+ </returns>
+</member>
+<member name="E:MyDll.Master_ModBusOPR_V2.OutputDataEvent">
+ <summary>
+ 输出数据事件
+ </summary>
+ <param name="dp">数据首地址</param>
+ <param name="offset">偏移字节量</param>
+ <param name="dl">数据字节数，输出实际字节量，输入处理字节量，小于0表示处理异常不要继续</param>
+ <remarks></remarks>
+</member>
+<member name="F:MyDll.Master_ModBusOPR_V2.TimeOutMs">
+ <summary>
+ 超时毫秒数，为0时关闭超时
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:MyDll.Master_ModBusOPR_V2.RetryNum">
+ <summary>
+ 重试次数
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:MyDll.Master_ModBusOPR_V2.ModBusType">
+ <summary>
+ Modbus类型
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.ReadCoils(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读线圈
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.ReadDiscreteInputs(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读离散输入
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.ReadHoldingRegisters(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读保持寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.ReadInputRegisters(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 读输入寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">起读地址</param>
+ <param name="rn">起读个数(大于0)</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>读到的结果 Nothing表示设备未响应 或 出错</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.WriteSingleCoil(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.Boolean,System.Int32@)">
+ <summary>
+ 阻塞型 写单线圈
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">True:表示ON  False:表示OFF</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.WriteSingleRegister(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.UInt16,System.Int32@)">
+ <summary>
+ 阻塞型 写单寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">写的值</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.WriteMultipleCoils(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.Boolean[],System.Int32@)">
+ <summary>
+ 阻塞型 写多线圈
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">写的值</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.WriteMultipleRegisters(MyDll.Master_ModBusOPR_V2.ModbusProtocol,System.Byte,System.UInt16,System.UInt16[],System.Int32@)">
+ <summary>
+ 阻塞型 写多寄存器
+ </summary>
+ <param name="cp">通信协议</param>
+ <param name="did">站号(1~247)</param>
+ <param name="startadd">写的地址</param>
+ <param name="value">写的值</param>
+ <param name="errcode">返回的错误码（0:表示无错，大于0为错误码，小于0表示设备未响应(设备不存在 或 接口未开启) 或 参数出错）</param>
+ <returns>False:设备无返应 或 出错  True:写操作成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.StopRequist">
+ <summary>
+ 停止正在等待获取的操作
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.InputData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 输入数据接口
+ </summary>
+ <param name="dp">数据首地址</param>
+ <param name="offset">有效数据偏移首地址的字节数</param>
+ <param name="dl">有效数据的字节数</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Master_ModBusOPR_V2.ModbusDecoder(System.Byte[],System.Int32)">
+ <summary>
+ 协议解码
+ </summary>
+ <param name="dp">待解码数组</param>
+ <param name="dl">待解码字节数</param>
+ <returns>
+ 大于0表示已解码字节数(意思是有识别到一条完整的命令及所含的数据) 
+ 小于0表示未能识别的字节数（意思是希望删除未能识别的字节数） 
+ 等于0等待更多数据（意思是有识别到命令，但是未完整，不要删除数据，要等更多的数据）
+ </returns>
+</member>
+<member name="M:MyDll.OperationRecordsOPR.AddRecode(System.String,System.String,System.String)">
+ <summary>
+ 添加一条记录接口
+ </summary>
+ <param name="user">某人</param>
+ <param name="position">某处</param>
+ <param name="events">某事</param>
+ <returns>Trur:添加成功 False:添加失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OperationRecordsOPR.SaveNow">
+ <summary>
+ 马上保存记录
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OperationRecordsOPR.OutPutRecode">
+ <summary>
+ 导出记录
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanel_BackOPR.Struct_GetStructEvent">
+ <summary>
+ 获取结构信息事件
+ </summary>
+ <param name="pwtn">密码 或 表名</param>
+ <param name="pwtnflag">True:表示pwtn是密码 False:表示pwtn是表名</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanel_BackOPR.Scan_StartScanfEvent">
+ <summary>
+ 启动扫描事件
+ </summary>
+ <param name="tablename">表名字符串</param>
+ <param name="startresult">启动结果(True:启动成功 False:启动失败)</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanel_BackOPR.Scan_GetScanfInfoEvent">
+ <summary>
+ 获取扫描信息事件
+ </summary>
+ <param name="tablename">表名字符串</param>
+ <param name="scanfstatus">扫描状态(True:继续扫描  False:停止扫描了)</param>
+ <param name="scanfinfo">扫描信息结果</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ParaPanel_BackOPR.Scan_StopScanfEvent">
+ <summary>
+ 停止扫描事件
+ </summary>
+ <param name="tablename">表名字符串</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_BackOPR.DataInput(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 接收面板数据通道
+ </summary>
+ <param name="dp">面板数据首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="dl">数据字节数</param>
+ <returns>实际接收字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_BackOPR.GetParaValue(System.String,System.String)">
+ <summary>
+ 获取参数值
+ </summary>
+ <param name="tname">参数表名</param>
+ <param name="pname">参数名</param>
+ <returns>返回对应的参数值</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_BackOPR.SetParaValue(System.String,System.String,System.String)">
+ <summary>
+ 设置参数值
+ </summary>
+ <param name="tname">参数表名</param>
+ <param name="pname">参数名</param>
+ <param name="pvalue">参数值</param>
+ <returns>空:设置成功 NG:未找到具体参数 其他:不成功原因</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_BackOPR.SetDefaultValue(System.String)">
+ <summary>
+ 恢复出厂值
+ </summary>
+ <param name="tname">待恢复出厂值的参数表名</param>
+ <returns>NG:恢复失败 空:恢复成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_BackOPR.InputLocalParaFromFile(System.String)">
+ <summary>
+ 从文件导入参数，注意是通过文件名和扩展来定位参数表并导入的
+ 目的是为了防止导入的参数被破坏时，能够及时识别出来
+ </summary>
+ <param name="ffn">待导入的全文件</param>
+ <returns>小于0:导入失败或文件不存在  其他值:导入成功的参数个数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_FrontOPR.DataInput(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 数据输入通道
+ </summary>
+ <param name="dp">数据首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="dl">数据字节数</param>
+ <returns>实际的接收的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_FrontOPR.ShowWindows(System.String)">
+ <summary>
+ 显示窗口
+ </summary>
+ <param name="ids">设备ID，无此ID则为空字符串</param>
+ <returns>True:显示成功 False:显示失败</returns>
+ <remarks>需要由UI线程来调用！！！</remarks>
+</member>
+<member name="M:MyDll.ParaPanel_FrontOPR.CloseWindows">
+ <summary>
+ 关闭窗口
+ </summary>
+ <returns>True:关闭成功 False:关闭失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_FrontOPR.GeneratePanel(System.String,System.String)">
+ <summary>
+ 生成一个参数操作的Panel对象
+ </summary>
+ <param name="ids">设备ID，无此ID则为空字符串</param>
+ <param name="tabname">所要加载的参数表名</param>
+ <returns>生成的Panel对象</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaPanel_FrontOPR.ParaPanel_Enable(System.Boolean)">
+ <summary>
+ Panel控件的使能与禁能
+ </summary>
+ <param name="bool">True:使能 False:禁能(成灰色禁止操作)</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PassWordPanelForm.SetStruct(MyDll.ParaPanel_TypeDefOPR.PaWdStructType,System.Boolean)">
+ <summary>
+ 设置结构信息
+ </summary>
+ <param name="si">结构信息对象</param>
+ <param name="refresh">True:刷新 False:不刷新</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.#ctor">
+ <summary>
+ 默认中文界面，且无需初始化功能键状态的实例化接口
+ 适用于最普通用户使用。
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.#ctor(MyDll.DataStreamPanelOPR.FormStructInfoType)">
+ <summary>
+ 可以修改界面信息，如改为英文等及图标，且无需初始化功能键状态的实例化接口
+ 适用于修改为英文或其他有个性的界面信息
+ </summary>
+ <param name="si">界面信息对象</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.#ctor(MyDll.DataStreamPanelOPR.FunStatusInfoType)">
+ <summary>
+ 使用默认中文界面，但需要对功能键状态进行初始化的实例化接口
+ 适用于需要将功能状态进行保存及初始化，以保证每次开启窗口，功能状态不会发生变化的需求
+ 注意，需要响应FunctionStatusChangeEvent事件，通过该事件，用于保存状态变化的信息
+ </summary>
+ <param name="fsi">功能键状态对象</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.#ctor(MyDll.DataStreamPanelOPR.FormStructInfoType,MyDll.DataStreamPanelOPR.FunStatusInfoType)">
+ <summary>
+ 即要修改界面信息，又要对功能键状态进行初始化的实例化接口
+ 适用于即要修改界面信息，又要求每次开启窗口，功能键状态不发生变化的用户的需求。
+ </summary>
+ <param name="si">界面信息对象</param>
+ <param name="fsi">功能键状态对象</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.DataInput(System.Byte[],System.UInt32,System.UInt32,MyDll.DataStreamPanelOPR.DataTypeEnum)">
+ <summary>
+ 面板接收数据通道
+ 如果存在中文，需要自行保证输入的起始数据为正常中文的起始数据
+ 否则会出现乱码
+ </summary>
+ <param name="dp">面板数据首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="dl">数据字节数</param>
+ <param name="dt">数据类型</param>
+ <returns>实际接收字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.ShowWindows">
+ <summary>
+ 显示窗口
+ </summary>
+ <returns>True:显示成功 False:显示失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.DataStreamPanelOPR.CloseWindows">
+ <summary>
+ 关闭窗口
+ </summary>
+ <returns>True:关闭成功 False:关闭失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CompareTestPanelOPR.DataInput(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 面板接收数据通道
+ </summary>
+ <param name="dp">面板数据首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="dl">数据字节数</param>
+ <returns>实际接收字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CompareTestPanelOPR.ShowWindows">
+ <summary>
+ 显示窗口
+ </summary>
+ <returns>True:显示成功 False:显示失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CompareTestPanelOPR.CloseWindows">
+ <summary>
+ 关闭窗口
+ </summary>
+ <returns>True:关闭成功 False:关闭失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans.InData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 输入数据
+ </summary>
+ <param name="dp">输入数据数组</param>
+ <param name="offset">从数组偏移的字节量开始输入</param>
+ <param name="dl">待输入字节数</param>
+ <returns>实际输入字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans.GenerateRequestUpdateInf">
+ <summary>
+ 生成请求升级信息
+ </summary>
+ <returns>生成的字节数据</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans.GenerateAckUpdateInf(MyDll.FileUpdateTrans.UpdateInfType)">
+ <summary>
+ 生成应答升级信息
+ </summary>
+ <param name="uit">升级信息类型</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans.GenerateRequestUpdateData(MyDll.FileUpdateTrans.UpdateHeadType)">
+ <summary>
+ 生成请求升级数据
+ </summary>
+ <param name="uht">升级头类型参数</param>
+ <returns>生成的字节数据</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans.GenerateAckUpdateData(MyDll.FileUpdateTrans.UpdateHeadType,System.Byte[],System.UInt32)">
+ <summary>
+ 生成应答升级数据
+ </summary>
+ <param name="uht">升级头类型参数</param>
+ <param name="dp">数据数组</param>
+ <param name="dl">数据字节数，可以为0</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_S.OutputDataEvent">
+ <summary>
+ 输出数据事件
+ </summary>
+ <param name="dp">字节数组</param>
+ <param name="dl">输出的字节数</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_S.OperationFailEvent">
+ <summary>
+ 操作失败事件
+ </summary>
+ <param name="failstr">失败信息</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_S.CurrentRequestFileInfoEvent">
+ <summary>
+ 当前请求文件信息事件
+ </summary>
+ <param name="uht">升级信息头</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_S.#ctor(MyDll.FileUpdateTrans_S.UpdateInfoType)">
+ <summary>
+ 实例化
+ </summary>
+ <param name="uit">更新信息类型</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_S.InputData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 数据输入
+ </summary>
+ <param name="dp">字节数组</param>
+ <param name="offset">字节数组起始偏移字节量</param>
+ <param name="dl">字节数</param>
+ <returns>小于0:错误  其他值:实际接收的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_S.RefreshUpdateInfo(MyDll.FileUpdateTrans_S.UpdateInfoType)">
+ <summary>
+ 刷新升级信息
+ </summary>
+ <param name="uit">更新信息类型(默认包大小首次修改有效，后续修改无效)</param>
+ <returns>OK:刷新成功 其他:刷新失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_S.GetUpdateInfo">
+ <summary>
+ 获取更新信息
+ </summary>
+ <returns>获取到的信息</returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FolderOPR.FolderCopySpeedEvent">
+ <summary>
+ 拷贝文件速度事件
+ </summary>
+ <param name="copyedfilenum">已拷贝文件数</param>
+ <param name="allfilenum">总文件数</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.FolderCopy(System.String,System.String)">
+ <summary>
+ 文件夹覆盖复制
+ </summary>
+ <param name="sourceDirectory">源目录</param>
+ <param name="destinationDirectory">目标目录</param>
+ <returns>True:复制成功 False:复制失败(源文件夹不存在 或 某个文件复制失败)</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.FolderCopy(System.String,System.String,System.String[],System.String[])">
+ <summary>
+ 文件夹覆盖复制
+ </summary>
+ <param name="sourceDirectory">源目录</param>
+ <param name="destinationDirectory">目标目录</param>
+ <param name="nocopypath">不复制的目标路径</param>
+ <param name="nocopyfile">不复制的目标文件</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.FolderDel(System.String)">
+ <summary>
+ 文件夹删除
+ </summary>
+ <param name="CurrPath">待删除文件夹目录</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.GetFileNumber(System.String,System.Boolean)">
+ <summary>
+ 获取指定目录(子目录)的文件个数
+ </summary>
+ <param name="path">指定目录</param>
+ <param name="submode">True:含子目录 False:不含子目录</param>
+ <returns>
+ 返回值:文件数
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.GetAllFullFileName(System.String,System.Boolean)">
+ <summary>
+ 遍历指定文件夹并返回全文件名
+ </summary>
+ <param name="vbFilePath">遍历目录遍历目录，如E:\12\34</param>
+ <param name="submode">True:遍历子目录  False:不遍历子目录</param>
+ <returns>返回遍历到的全文件名</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.GetAllFullFileName(System.String,System.String,System.Boolean)">
+ <summary>
+ 遍历指定路径下，指定扩展名的全文件名
+ </summary>
+ <param name="vbFilePath">遍历目录，如E:\12\34</param>
+ <param name="exname">扩展名，如.ext</param>
+ <param name="submode">True:遍历子目录  False:不遍历子目录</param>
+ <returns>返回遍历到的全文件名</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.GetAllFileName(System.String,System.Boolean)">
+ <summary>
+ 遍历指定文件夹并返回文件名和扩展名
+ </summary>
+ <param name="vbFilePath">指定遍历的目录</param>
+ <param name="submode">True:遍历子目录  False:不遍历子目录</param>
+ <returns>返回遍历到的文件名和扩展名</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.GetAllFolderName(System.String)">
+ <summary>
+ 遍历指定文件夹下的所有的文件夹名
+ </summary>
+ <param name="vbFilePath">指定遍历的目录</param>
+ <returns>返回遍历到的文件夹名</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FolderOPR.ModifyReadOnlyAttributes(System.String,System.Boolean)">
+ <summary>
+ 修改指定目录及其子目录中的所有文件的只读属性 
+ </summary>
+ <param name="directoryPath">指定目录，不带\</param>
+ <param name="isReadOnly">True:改为只读 False:改为非只读</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ProcessOPR.FindWindow(System.String@,System.String@)">
+ <summary>
+ 根据标题名和窗体类别,返回窗体的句柄
+ </summary>
+ <param name="lpClassName">窗体类的名字</param>
+ <param name="lpWindowName">窗体标题名字</param>
+ <returns>窗口名柄</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ProcessOPR.GetWindowThreadProcessId(System.Int64,System.Int64@)">
+ <summary>
+ 根据句柄，获取进程ID
+ </summary>
+ <param name="Hwnd">句柄</param>
+ <param name="lpdwProcessId">返回的进程ID</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ProcessOPR.OutputProcessNumByProcessName(System.String)">
+ <summary>
+ 通过进程名，输出运行的进程个数
+ </summary>
+ <param name="processname">进程名</param>
+ <returns>运行的进程个数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ProcessOPR.RunExeByNewProcess(System.String)">
+ <summary>
+ 使用新进程来运行exe
+ </summary>
+ <param name="exeffn">exe全文件名</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ProcessOPR.CloseProcessByProcessName(System.String)">
+ <summary>
+ 通过进程名来关闭指定进程
+ </summary>
+ <param name="processname">进程名</param>
+ <returns>True:找到进程并执行关闭 False:未找到进程</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.XmlParaOPR.#ctor(System.String)">
+ <summary>
+ 实例化
+ </summary>
+ <param name="encodeinf">保存所使用的编码（UTF-8、GB2312等）</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.XmlParaOPR.ReadElementFromXml(System.String)">
+ <summary>
+ 从XML文件中读取所有段名
+ </summary>
+ <param name="ffn">xml文件全文件名</param>
+ <returns>Nothing:没有段名   其他:段名数组</returns>
+</member>
+<member name="M:MyDll.XmlParaOPR.ReadElementFromXml(System.String,System.String)">
+ <summary>
+ 从XML文件中读取指定段名下的所有参数名
+ </summary>
+ <param name="ffn">xml文件全文件名</param>
+ <param name="secname">指定段名</param>
+ <returns>Nothing:没有参数名   其他:参数名数组</returns>
+</member>
+<member name="M:MyDll.XmlParaOPR.ReadElementFromXml(System.String,System.String,System.String)">
+ <summary>
+ 从XML文件中读取指定段名、指定参数名的参数值
+ </summary>
+ <param name="ffn">xml文件全文件名</param>
+ <param name="secname">指定段名</param>
+ <param name="pname">指定的参数名</param>
+ <returns>Nothing:参数名不存在   其他:参数值数组</returns>
+</member>
+<member name="M:MyDll.XmlParaOPR.WriteElementToXml(System.String,System.String,System.String[],System.String)">
+ <summary>
+ 将参数值写到XML文件中指定段名、指定参数名下
+ </summary>
+ <param name="secname">指定段名</param>
+ <param name="pname">指定参数名</param>
+ <param name="pvalue">参数值</param>
+ <param name="ffn">xml文件全文件名</param>
+ <returns>True:写成功 False:写失败</returns>
+</member>
+<member name="M:MyDll.XmlParaOPR.DeleteElementFromXml(System.String,System.String,System.String)">
+ <summary>
+ 从XML文件中删除指定段名、指定参数名的值
+ </summary>
+ <param name="secname">指定段名</param>
+ <param name="pname">指定参数名</param>
+ <param name="ffn">xml全文件名</param>
+</member>
+<member name="M:MyDll.XmlParaOPR.DeleteElementFromXml(System.String,System.String)">
+ <summary>
+ 从XML文件中删除指定段名的所有参数
+ </summary>
+ <param name="secname">指定段名</param>
+ <param name="ffn">xml全文件名</param>
+</member>
+<member name="M:MyDll.Starmach_NetPrint_ProtocolDecode.InData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 输入数据
+ </summary>
+ <param name="dp"></param>
+ <param name="offset"></param>
+ <param name="dl"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.Starmach_NetPrint_ProtocolDecode.OutReceBufferUserByteSize">
+ <summary>
+ 输出接收缓存里未处理的字节数
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="T:MyDll.CMDRunOPR.TipInfoFlag">
+ <summary>
+ 提示信息标志
+ </summary>
+</member>
+<member name="E:MyDll.CMDRunOPR.StartRunEvent">
+ <summary>
+ 开始运行事件
+ </summary>
+</member>
+<member name="E:MyDll.CMDRunOPR.OutRunTipInfoEvent">
+ <summary>
+ 输出运行信息事件
+ </summary>
+ <param name="infostr">运行信息</param>
+ <param name="infoflag">信息标志</param>
+</member>
+<member name="E:MyDll.CMDRunOPR.EndRunEvent">
+ <summary>
+ 结束运行事件
+ </summary>
+</member>
+<member name="M:MyDll.CMDRunOPR.RunCMD(System.String,System.String)">
+ <summary>
+ 不显示命令行的情况下，启动使用命令行来执行命令cmds
+ </summary>
+ <param name="cmds">待执行的命令，如 cmake --version </param>
+ <param name="workingDirectory">在指定路径下执行命令cmds，不填时默认为空。如 F:\1\2>_ 表示在路径F:\1\2下来执行命令 </param>
+ <returns>OK:启动成功 其他:启动失败原因</returns>
+</member>
+<member name="M:MyDll.CheckUpdateCnfOPR.StartCheckUpdateExe">
+ <summary>
+ 运行检查更新工具
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CheckUpdateCnfOPR.InPutCheckUpdateTool">
+ <summary>
+ 导入检查更新工具
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CheckUpdateCnfOPR.OutPutCheckUpdateTool">
+ <summary>
+ 导出检查更新工具
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.CheckUpdateCnfOPR.OutCheckUpdateInfFormIni(MyDll.CheckUpdateCnfOPR.CheckUpdateCnfType@)">
+ <summary>
+ 从ini输出检查更新信息
+ </summary>
+ <param name="cuct">输出的信息</param>
+ <returns>True:表示信息完整 False:表示信息不完整</returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.OutputDataEvent">
+ <summary>
+ 输出数据事件
+ </summary>
+ <param name="dp">字节数组</param>
+ <param name="dl">输出的字节数</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.GetInfoSuccessEvent">
+ <summary>
+ 获取信息成功事件
+ </summary>
+ <param name="updateinfo">升级信息参数</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.GetFileFrameNumEvent">
+ <summary>
+ 获取文件帧数事件（指示当前获取文件的当前帧号）----用于进度跟踪
+ </summary>
+ <param name="color">返回颜色（不返回也可以）</param>
+ <param name="info">返回信息（不返回也可以）</param>
+ <param name="CurrentFrameNumber">当前帧号</param>
+ <param name="AllFrameNumber">总帧数</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.GetFileSuccessEvent">
+ <summary>
+ 获取文件成功事件
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.SetPackSizeSuccessEvent">
+ <summary>
+ 设置包大小成功事件
+ </summary>
+ <param name="packsize">帧包大小，单位字节</param>
+ <param name="allframenum">总帧包数</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.OperationFailEvent">
+ <summary>
+ 操作失败事件
+ </summary>
+ <param name="failinfo">失败的信息</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.FileUpdateTrans_C.OutRecodeInfoEvent">
+ <summary>
+ 输出记录信息事件
+ </summary>
+ <param name="position">函数方法</param>
+ <param name="thing">记录信息</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_C.#ctor(System.UInt32)">
+ <summary>
+ 实例化
+ </summary>
+ <param name="timeoutsec">等待应答超时秒数</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_C.InputData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 数据输入
+ </summary>
+ <param name="dp">字节数组</param>
+ <param name="offset">字节数组起始偏移字节量</param>
+ <param name="dl">字节数</param>
+ <returns>小于0:错误  其他值:实际接收的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_C.StartGetInfo">
+ <summary>
+ 启动获取信息
+ </summary>
+ <returns>True:启动成功 False:启动失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_C.StartGetFile(MyDll.FileUpdateTrans.UpdateHeadType,System.UInt32,System.Boolean,System.String)">
+ <summary>
+ 启动获取文件
+ </summary>
+ <param name="fileinfo">
+ 文件信息参数(需要提供以下几种信息)，请从GetInfoSuccessEvent事件获取
+ fileinfo.Size：文件大小
+ fileinfo.FrameNum：原总帧包数
+ fileinfo.CheckSum：CheckSum信息
+ fileinfo.Model：型号
+ fileinfo.ProStr：项目号
+ fileinfo.Type：文件类型
+ fileinfo.Version：版本号
+ fileinfo.DeviceID：设备ID
+ </param>
+ <param name="newallframenum">新总帧包数（如果希望调整总包数，则可以在此修改，改完后，每个帧包数据的大小将改变）</param>
+ <param name="uidflag">True:使用通用ID    False:使用fileinfo.DeviceID提供的ID</param>
+ <param name="saveffn">另存的全文件名</param>
+ <returns>True:启动成功 False:启动失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileUpdateTrans_C.StopOperation">
+ <summary>
+ 停止正在的操作(操作包括：获取信息、获取文件、设置包大小)
+ </summary>
+ <returns>True:停止成功 False:停止失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ToolOPR.StarToolExe(System.String,System.Boolean)">
+ <summary>
+ 运行工具
+ </summary>
+ <param name="tffn">工具全文件名</param>
+ <param name="copyrun">True:拷贝运行 False:直接运行</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ToolOPR.InPutTool(System.String)">
+ <summary>
+ 导入工具
+ </summary>
+ <param name="tffn">工具全文件名</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ToolOPR.OutPutTool(System.String)">
+ <summary>
+ 导出工具
+ </summary>
+ <param name="tffn">工具全文件名</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.QRcodeOPR.Decoder(System.String)">
+ <summary>
+ QR码图片识别
+ </summary>
+ <param name="picffn">图片全文件名</param>
+ <returns>""表示识别失败 非空:表示识别成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.QRcodeOPR.Decoder(System.Drawing.Image)">
+ <summary>
+ QR码识别
+ </summary>
+ <param name="pic">图片</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.QRcodeOPR.Encoder(System.String,System.String)">
+ <summary>
+ QR编码生图片文件
+ </summary>
+ <param name="text">待编码字符串</param>
+ <param name="picffn">生成图片的全文件名</param>
+ <returns>True:成功 False：失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.QRcodeOPR.Encoder(System.String,System.Drawing.Image@)">
+ <summary>
+ QR编码
+ </summary>
+ <param name="text">待编码字符串</param>
+ <param name="pic">生成的目标对象</param>
+ <returns>True:成功 False：失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterCppAPI.ExeCmd(System.String)">
+ <summary>
+ 执行命令行
+ </summary>
+ <param name="sCommandLine">命令行语句</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR2.#ctor(MyDll.ParaTabPage_Base.KeyInfConfig)">
+ <summary>
+ 实例化时，需要事先给定本TabPage页按键图片及名称    ''' 
+ </summary>
+ <param name="cfg">配置结构体。如果Tabel_Name不知，可以为""</param>
+</member>
+<member name="M:MyDll.ParaOPR2.GenerateFullTabParaFromStr(System.String,System.Int32)">
+ <summary>
+ 从指定STR中生成完整的TabPage页
+ </summary>
+ <param name="strtemp">可以是ini全文件名，也可以是Json格式的参数字符串</param>
+ <param name="tn">ini全文件名时固定为0 Json时为所要获取的表索引号</param>
+ <returns>Nothing:生成失败 非Nothing:生成成功</returns>
+</member>
+<member name="M:MyDll.ParaOPR2.GetParaValueFromIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct[]@)">
+ <summary>
+ 根据结构化参数中的参数名，从指定的ini全文件名中，获取对应的参数值
+ 为代码提供参数值获取接口
+ </summary>
+ <param name="iniffn">ini文件全文件名</param>
+ <param name="default_para_struct">事先含有参数名的结构体，用于返回获取到的参数值</param>
+ <returns>"OK":表示获取成功，其他值:表示获取失败</returns>
+</member>
+<member name="M:MyDll.ParaOPR2.SetParaAttributeToIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct)">
+ <summary>
+ 将参数信息修改到指定的ini全文件名中（参数名要存在）
+ 为代码提供参数设置接口
+ </summary>
+ <param name="iniffn">ini文件全文件名</param>
+ <param name="para_struct">待设置的参数信息</param>
+ <returns>"OK":表示设置成功，其他值:表示设置失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR2.GenerateDefaultParaToIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct[],System.String)">
+ <summary>
+ 用于根据输入的结构参数，生成.ini文件
+ </summary>
+ <param name="tabname">表名，用于显示在选项页上的名字</param>
+ <param name="default_para_struct">默认结构体参数</param>
+ <param name="iniffn">保存的ini全文件名</param>
+ <returns>"OK":表示生成成功，其他值:表示生成失败</returns>
+</member>
+<member name="M:MyDll.ParaOPR2.JsonSetParaAckStrProcess(System.String)">
+ <summary>
+ 判断是否为参数设置应答的Json串
+ </summary>
+ <param name="strtemp"></param>
+ <returns>小于0:不是   0:是，但表名不一样   大于0:是</returns>
+</member>
+<member name="M:MyDll.ParaOPR2.GetTableName">
+ <summary>
+ 获取当前参数表的表名
+ </summary>
+ <returns>返回当前参数表的表名</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaOPR2.ModifyStatusINF(System.String)">
+ <summary>
+ 修改状态信息
+ </summary>
+ <param name="statusinf">状态信息</param>
+ <remarks>无</remarks>
+</member>
+<member name="M:MyDll.ParaOPR2.IsAndProcessParaJsonFormat(System.Object,System.Boolean@)">
+ <summary>
+ 判断并处理参数请求应答格式的Json对象
+ </summary>
+ <param name="obj">待处理Json对象</param>
+ <param name="result">处理结果 True:表示是参数表 False:表示不是参数表</param>
+ <returns>返回N张参数表</returns>
+</member>
+<member name="M:MyDll.ParaOPR2.IsAndProcessParaSetAckJsonFormat(System.String,System.String@,System.Boolean@)">
+ <summary>
+ 判断是否为参数设置的应答Json串
+ </summary>
+ <param name="strtemp">待解码的Json串</param>
+ <param name="tname">返回表名</param>
+ <param name="result">返回True:是参数设置应答包 False:不是参数设置应答包</param>
+ <returns></returns>
+</member>
+<member name="M:MyDll.ParaOPR2.FillDataToTabPage(MyDll.ParaOPR2.ParaList,MyDll.ParaTabPage_Base.KeyInfConfig)">
+ <summary>
+ 往生成的空白TabPage页填充内容
+ </summary>
+ <param name="paratab"></param>
+ <param name="csi"></param>
+ <returns></returns>
+</member>
+<member name="M:MyDll.ParaOPR2.GenerateFreeParaTabPage(MyDll.ParaTabPage_Base.KeyInfConfig)">
+ <summary>
+ 生成空白TabPage页
+ </summary>
+ <param name="csi"></param>
+ <returns></returns>
+</member>
+<member name="M:MyDll.PrinterOPR.GetPrinterAttribute(System.String)">
+ <summary>
+ 根据打印机名 获取打印机属性信息
+ </summary>
+ <param name="printername">指定打印机名</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.PrinterRename(System.String,System.String)">
+ <summary>
+ 打印机重命名
+ </summary>
+ <param name="oldname">旧打印机名</param>
+ <param name="newname">新打印机名</param>
+ <returns>True:重命名成功 False:重命名失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.SetDefaultPrinter(System.String)">
+ <summary>
+ 将指定打印机设置为默认打印机
+ </summary>
+ <param name="printernames">指定的打印机名</param>
+ <returns>True:设置成功  False:设置失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.PrinterPrintTestPage(System.String)">
+ <summary>
+ 指定打印机打印自检页
+ </summary>
+ <param name="printernames">指定的打印机名</param>
+ <returns>True:打印成功 False:打印失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.CancelAllJobs(System.String)">
+ <summary>
+ 取消指定打印机的所有打印任务
+ </summary>
+ <param name="printernames">指定的打印机名</param>
+ <returns>True:取消成功 False:取消失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.ResumeJobs(System.String)">
+ <summary>
+ 恢复指定打印机的打印任务
+ </summary>
+ <param name="printernames">指定的打印机名</param>
+ <returns>True:恢复成功 False:恢复失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.PauseJobs(System.String)">
+ <summary>
+ 暂停指定打印机的打印任务
+ </summary>
+ <param name="printernames">指定的打印机名</param>
+ <returns>True:暂停成功 False:暂停失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.PrinterDel(System.String)">
+ <summary>
+ 删除指定的打印机
+ </summary>
+ <param name="printernames">打印机名</param>
+ <returns>False:删除失败(可能不存在) True:删除成功</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.PrinterAdd(System.String,System.String,System.String)">
+ <summary>
+ 添加打印机
+ </summary>
+ <param name="drivernames">驱动名</param>
+ <param name="portnames">端口名</param>
+ <param name="printernames">打印机名</param>
+ <returns>True:添加成功 False:添加失败</returns>
+ <remarks>需要驱动存在才可以(驱动备份中的驱动、打印服务器属性中的驱动)</remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.TCPPrintPort_SetPortNum(System.String,System.Int32)">
+ <summary>
+ TCP打印端口 之 设置端口号
+ </summary>
+ <param name="portname">打印端口名称</param>
+ <param name="portnum">TCP端口号</param>
+ <returns>OK表示执行操作成功 其他表示失败</returns>
+ <remarks>不判断打印端口号名称是否存在</remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.GetPrinterName">
+ <summary>
+ 获取本机打印机名称
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterOPR.GetPrinterNameBaseDriverName(System.String)">
+ <summary>
+ 查找使用指定驱动名的打印机名
+ </summary>
+ <param name="drivername">驱动名</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.JsonOPR.Encoder(System.Object)">
+ <summary>
+ 根据输入的结构数据，生成Json字符串
+ </summary>
+ <param name="obj">结构数据</param>
+ <returns>返回空，则生成失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.JsonOPR.Decoder(System.String)">
+ <summary>
+ 根据输入的Json字符串，生成结构数据
+ </summary>
+ <param name="jsonstr">Json格式字符串</param>
+ <returns>Nothing表示生成失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.GetByteArrayFromHexString(System.String)">
+ <summary>
+ 从含有十六进制的字符串中，将所有十六进制取出
+ </summary>
+ <param name="textstr">含有十六进制的字符串</param>
+ <returns>取到的字节数组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.IsASCII(System.String)">
+ <summary>
+ 判断是否为Ascii串（33~126）
+ </summary>
+ <param name="str"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.StringToByte_ANSI_936(System.String)">
+ <summary>
+ 字符串 转 ANSI的936编码(支持含有中文)
+ </summary>
+ <param name="str">待转字符串</param>
+ <returns>转换后的字节组</returns>
+ <remarks>不含\0 且 字符串不支持转义符</remarks>
+</member>
+<member name="M:MyDll.StrCode.ByteToString_ANSI_936(System.Byte[])">
+ <summary>
+ 字节 按ANSI_936编码 转为字符串
+ </summary>
+ <param name="bdata">字节组</param>
+ <returns>转换后的字符串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.StringToByte_Unicode(System.String)">
+ <summary>
+ 字符串 转 Unicode编码
+ </summary>
+ <param name="str">待转字符串</param>
+ <returns>转换后的字节组</returns>
+ <remarks>不含\0</remarks>
+</member>
+<member name="M:MyDll.StrCode.ByteToString_Unicode(System.Byte[])">
+ <summary>
+ 字节 按Unicode编码 转为字符串
+ </summary>
+ <param name="bdata">字节组</param>
+ <returns>转换后的字符串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.StringToByte_UTF8(System.String)">
+ <summary>
+ 字符串 转 UTF8编码
+ </summary>
+ <param name="str">待转字符串</param>
+ <returns>转换后的字节组</returns>
+ <remarks>不含\0</remarks>
+</member>
+<member name="M:MyDll.StrCode.ByteToString_UTF8(System.Byte[])">
+ <summary>
+ 字节 按UTF8编码 转为字符串
+ </summary>
+ <param name="bdata">字节组</param>
+ <returns>转换后的字符串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.StringToByte_UTF32(System.String)">
+ <summary>
+ 字符串 转 UTF32编码
+ </summary>
+ <param name="str">待转字符串</param>
+ <returns>转换后的字节组</returns>
+ <remarks>不含\0</remarks>
+</member>
+<member name="M:MyDll.StrCode.ByteToString_UTF32(System.Byte[])">
+ <summary>
+  字节 按UTF32编码 转为字符串
+ </summary>
+ <param name="bdata">字节组</param>
+ <returns>转换后的字符串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.StrCode.FirstStrZhuanYi(System.String@)">
+ <summary>
+ 将字符串中的首个字符进行处理，如果不是转义符，则直接按936编码转为数组
+ 如果是转义符，则按转义符的标准进行转义
+ </summary>
+ <param name="strt">输入:待处理字符串 输出:剩字未处理字符串</param>
+ <returns>字节数组(Nothing:表示处理失败 非Nothing:表示处理成功)</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.SerialOPR.Send(System.Byte[])">
+ <summary>
+ 阻塞型发送数据接口
+ </summary>
+ <param name="sp">待发送的字节数组</param>
+ <returns>小于0：发送失败，其他值：返回实际发送的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.SerialOPR.Send(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 阻塞型发送数据接口
+ </summary>
+ <param name="sp">待发送的字节数组</param>
+ <param name="offset">偏移量</param>
+ <param name="sl">待发送字节数</param>
+ <returns>小于0：发送失败，其他值：返回实际发送的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.SerialOPR.OutCtsStatus">
+ <summary>
+ 输出Cts状态
+ </summary>
+ <returns>小等于0：禁止发送  大于0：允许发送</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ZipOPR.ZipCompressFile(System.String,System.String)">
+ <summary>
+ 压缩文件
+ </summary>
+ <param name="SourceFileFFN">待压缩全文件名</param>
+ <param name="NewZipFFN">压缩后的全文件名，以.zip 或 .rar为格式</param>
+ <returns>True表示压缩成功 False表示压缩失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ZipOPR.ZipCompressFolder(System.String,System.String)">
+ <summary>
+ 压缩文件夹
+ </summary>
+ <param name="SourcePathName">待压缩目录</param>
+ <param name="NewZipFFN">压缩后的全文件名，以.zip 或 .rar为格式</param>
+ <returns>True表示压缩成功 False表示压缩失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ZipOPR.ZipDeCompress(System.String,System.String)">
+ <summary>
+ zip解压
+ </summary>
+ <param name="zipFFN">待解压.zip全文件名</param>
+ <param name="DeCompPathName">解压路径</param>
+ <returns>True表示解压成功 False表示解压失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.WordOPR.FullReplace(System.String,System.String,System.String)">
+ <summary>
+ 全文档替换
+ </summary>
+ <param name="ffn">文档文件名</param>
+ <param name="findstr">待替换字符串</param>
+ <param name="repstr">替换字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.WordOPR.FullReplace_GoOn(System.String,System.String,System.String)">
+ <summary>
+ 连续多次替换操作，首次及后续都是用该接口，替换结束后，需要调用FullReplace_Close进行关闭
+ </summary>
+ <param name="ffn">文档文件名</param>
+ <param name="findstr">待替换字符串</param>
+ <param name="repstr">替换字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.WordOPR.FullReplace_Close(System.Boolean)">
+ <summary>
+ 连续多次替换操作结束后的关闭函数
+ </summary>
+ <param name="saveflag">True:保存并关闭 False:不保存关闭</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.IniOPR.GetSectionNamesFormINI(System.String)">
+ <summary>
+ 获取所有段名
+ </summary>
+ <param name="iniPath">ini文件全文件名</param>
+ <returns>段名字符串组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.IniOPR.GetKeyNamesFormINI(System.String,System.String)">
+ <summary>
+ 获取指定段名下的所有键名
+ </summary>
+ <param name="sectionName">指定段名</param>
+ <param name="iniPath">ini文件全文件名</param>
+ <returns>键名字符串组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.IniOPR.GetIntFromINI(System.String,System.String,System.Int32,System.String)">
+ <summary>
+ 从INI配置文件中获取类型为Int的配置项的值
+ (段名或键名 对象不存在时返回默认值)
+ </summary>
+ <param name="sectionName">段名</param>
+ <param name="keyName">键名</param>
+ <param name="defaultValue">默认值</param>
+ <param name="iniPath">ini文件全文件名</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.IniOPR.GetStrFromINI(System.String,System.String,System.String,System.String)">
+ <summary>
+ 从INI配置文件中获取类型为string的配置项的值
+ (段名或键名 对象不存在时返回默认值)
+ </summary>
+ <param name="sectionName">段名</param>
+ <param name="keyName">键名</param>
+ <param name="defaultValue">默认值</param>
+ <param name="iniPath">ini文件全文件名</param>
+ <returns>获取到的字符串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.IniOPR.WriteStrINI(System.String,System.String,System.String,System.String)">
+ <summary>
+ 向INI配置文件中写入类型为string的配置项的值
+ (段名或键名或ini文件不存在 会自动建立段名、键名、ini文件)
+ </summary>
+ <param name="sectionName">段名</param>
+ <param name="keyName">键名</param>
+ <param name="setValue">设置值</param>
+ <param name="iniPath">ini文件全文件名</param>
+ <returns>非0成功 0失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferMROPR.#ctor(System.UInt32)">
+ <summary>
+ 实例化缓存
+ </summary>
+ <param name="bufsize"></param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferMROPR.BufferReset(System.UInt32)">
+ <summary>
+ 缓存复位
+ </summary>
+ <param name="rp">复位读指针号</param>
+ <returns>True表示复位成功 False表示指针号不存在或复位失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferMROPR.BufferRegNewReadPoint">
+ <summary>
+ 注册新的读指针
+ </summary>
+ <returns>返回读指针号</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferMROPR.BufferWrite(System.Byte[],System.UInt32)">
+ <summary>
+ 写缓存
+ </summary>
+ <param name="wd">待写数组</param>
+ <param name="wl">待写字节数</param>
+ <returns>实际写入的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferMROPR.BufferRead(System.UInt32,System.Boolean,System.Byte[]@,System.UInt32)">
+ <summary>
+ 读缓存
+ </summary>
+ <param name="rp">读指针号</param>
+ <param name="rm">True直读 False预读</param>
+ <param name="rd">读到数据存放地址</param>
+ <param name="rl">待读取字节数</param>
+ <returns>实际读到的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferMROPR.BufferReadPM(System.UInt32,System.UInt32)">
+ <summary>
+ 读指针后移
+ </summary>
+ <param name="rp">读指针号</param>
+ <param name="rpm">预后移字节数</param>
+ <returns>实际后移字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.#ctor(System.UInt32)">
+ <summary>
+ 实例化缓存
+ </summary>
+ <param name="bufsize"></param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferReset">
+ <summary>
+ 缓存复位
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferWrite(System.Byte[],System.UInt32)">
+ <summary>
+ 写缓存
+ </summary>
+ <param name="wd">待写数组</param>
+ <param name="wl">待写字节数</param>
+ <returns>实际写入的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferWrite(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 写缓存
+ </summary>
+ <param name="wd">待写数组</param>
+ <param name="offset">待写数组偏移字节数</param>
+ <param name="wl">待写字节数</param>
+ <returns>实际写入的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferRead(System.Boolean,System.Byte[]@,System.UInt32)">
+ <summary>
+ 读缓存
+ </summary>
+ <param name="rm">True直读 False预读</param>
+ <param name="rd">读到数据存放地址</param>
+ <param name="rl">待读取字节数</param>
+ <returns>实际读到的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferReadPM(System.UInt32)">
+ <summary>
+ 读指针后移
+ </summary>
+ <param name="rpm">预后移字节数</param>
+ <returns>实际后移字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferUserByteSize">
+ <summary>
+ 获取缓存有效字节数
+ </summary>
+ <returns>返回缓存里的有效字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.BufferOPR.BufferFreeByteSize">
+ <summary>
+ 获取缓存有效空闲字节数
+ </summary>
+ <returns>返回缓存有效空闲字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterUSB.Open(System.String,System.String)">
+ <summary>
+ 开启打印机USB端口
+ </summary>
+ <param name="pids">USB的PID，不分大小写</param>
+ <param name="vids">USB的VID，不分大小写</param>
+ <returns>OK:开启成功 其他:开启失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterUSB.Close">
+ <summary>
+ 关闭打印机USB端口
+ </summary>
+ <returns>True:关闭成功 False:关闭失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterUSB.SendData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 往打印机USB端口发送数据
+ </summary>
+ <param name="sp">待发数据首地址</param>
+ <param name="offset">偏移字节数</param>
+ <param name="sl">发送字节数</param>
+ <returns>实际发送的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterUSB.GetDeviceIDInfo(System.Byte[],System.UInt32)">
+ <summary>
+ 获取设备枚举信息
+ </summary>
+ <param name="sp">存放空间首地址</param>
+ <param name="sl">存储空间字节数</param>
+ <returns>小于0:获取失败 其他值:获取到的有效字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.PrinterUSB.GetStatus(System.Byte[],System.UInt32)">
+ <summary>
+ 获取打印机状态，如0x18
+ </summary>
+ <param name="sp">存放空间首地址</param>
+ <param name="sl">存储空间字节数</param>
+ <returns>小于0:获取失败 其他值:获取到的有效字节数</returns>
+ <remarks>正常返回只有1个字节数，如0x18等</remarks>
+</member>
+<member name="M:MyDll.PrinterUSB.SoftReset">
+ <summary>
+ 对打印机进行软复位
+ </summary>
+ <returns>True:成功  False:失败</returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ClientHTTP.GetDataResponseEvent">
+ <summary>
+ Get数据的响应事件
+ </summary>
+ <param name="reponsestr">响应数据(GDE:表示Get操作失败 其他值:响应值)</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientHTTP.HTTP_GetData(System.String,System.String)">
+ <summary>
+ 用Get方法发送数据
+ </summary>
+ <param name="url">网址，如http://192.168.10.67:8081/</param>
+ <param name="data">参数</param>
+ <returns>True:表示启动OK False:表示启动失败(上个Get未完成)</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientHTTP.HTTP_PostData(System.String,System.String)">
+ <summary>
+ 用Post方法发送数据
+ </summary>
+ <param name="url">网址，如http://192.168.10.67:8081/</param>
+ <param name="data">参数</param>
+ <returns>应答数据</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetNetIPS">
+ <summary>
+ 获取本机IP地址(支持多个IP地址)
+ </summary>
+ <returns>返回本机IP地址串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetNetIPv4(System.String)">
+ <summary>
+ 获取网络IP
+ 将获取到的IP地址 与 当前IP地址相比较，如果在获取的IP中找到当前IP，则返回当前IP
+ 如果找不到，则
+ 只获取到1个IP，则返回获取到的IP
+ 如果获取到多个IP，则跳出选择框，供用户选择
+ 用户选择后，返回选中的IP。而那些没选中的，则保存到内部过滤IP阵列(实例化后，对象不释放，重复使用时)
+ 想要复位内部过滤IP阵列，则可以将默认IP设置为空
+ </summary>
+ <param name="currentip">当前IP地址，如果当前IP地址未知，则输入""</param>
+ <returns>IP地址</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.CheckIsNetPort(System.String)">
+ <summary>
+ 判断字符串是否为网络端口值
+ </summary>
+ <param name="pn">网络端口值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetNetCardNum">
+ <summary>
+ 获取网卡个数
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetNetCardIPv4Inf">
+ <summary>
+ 获取所有网卡的IPv4的地址信息
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetNetCardName">
+ <summary>
+ 获取网卡名
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetIPv4FromNetCardName(System.String)">
+ <summary>
+ 根据网卡名 获取IPv4地址
+ </summary>
+ <param name="netcardname">网卡名</param>
+ <returns>IPv4地址</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.CheckIsNetMAC(System.String)">
+ <summary>
+ 判断字符串是否为网络的MAC地址
+ </summary>
+ <param name="macs">待判断字符串</param>
+ <returns>True:是 False:否</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.CheckIsNetIP(System.String)">
+ <summary>
+ 判断字符串是否为网络IPv4地址
+ </summary>
+ <param name="ips">网络IPv4字符串</param>
+ <returns>True:是 False:否</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.CompareIP(System.String,System.String)">
+ <summary>
+ 比较IP地址
+ </summary>
+ <param name="ip1"></param>
+ <param name="ip2"></param>
+ <returns>2:ip1大于ip2  1:ip1=ip2  0:ip1小于ip2 小于0:非法IP</returns>
+</member>
+<member name="M:MyDll.NetOther.CheckIPOnRange(System.String,System.String,System.String)">
+ <summary>
+ 判断IP地址是否在指定的范围之内
+ </summary>
+ <param name="ips">待判断IP地址</param>
+ <param name="minip">最小IP地址</param>
+ <param name="maxip">最大IP地址</param>
+ <returns>True表示在范围之内 False表示不在 或 非法IP</returns>
+</member>
+<member name="M:MyDll.NetOther.NetIPSToNetIPV(System.String)">
+ <summary>
+ 网络IP字符串 转 网络IP值
+ </summary>
+ <param name="ips">网络IP字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.NetIPVToNetIPS(System.Int32[])">
+ <summary>
+ 网络IP值 转 网络IP字符串
+ </summary>
+ <param name="ip">网络IP值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.CheckTCPPortIsUsed(System.Int32)">
+ <summary>
+ 判断TCP端口是否被占
+ </summary>
+ <param name="port">端口号</param>
+ <returns>True:被占用 False:未占用</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.CheckUDPPortIsUsed(System.Int32)">
+ <summary>
+ 判断UDP端口是否被占
+ </summary>
+ <param name="port">端口号</param>
+ <returns>True:被占用 False:未占用</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.NetOther.GetNetCardINF">
+ <summary>
+ 获取网卡信息
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.TCP.CloseEvent">
+ <summary>
+ 断开事件
+ </summary>
+ <param name="closemode">等于0:对端断开 -1:接收错误断开 -2:接收异常断开 -3:手(主)动断开</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.TCPSocketStatus">
+ <summary>
+ 返回Socket连接状态
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.StartListen_NonBlock(System.String,System.String)">
+ <summary>
+ 非阻塞启动侦听
+ </summary>
+ <param name="lip">本地IP</param>
+ <param name="lport">侦听端口</param>
+ <returns>True:启动侦听成功 False:启动侦听失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.StartConnect_NonBlock(System.String,System.String)">
+ <summary>
+ 非阻塞启动连接服务器
+ </summary>
+ <param name="rip">远程IP</param>
+ <param name="rport">远程端口号</param>
+ <returns>True:启动连接成功 False:启动连接失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.StartConnect_NonBlock(MyDll.TCP.TCPCConnectPara)">
+ <summary>
+ 非阻塞启动连接服务器
+ </summary>
+ <param name="cp">连接参数</param>
+ <returns>True:启动连接成功 False:启动连接失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.SendData_NonBlock(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 启动异步非阻塞发送
+ </summary>
+ <param name="sp">待发数据数组</param>
+ <param name="offset">待发数据在数组中的起始偏移字节数</param>
+ <param name="sl">待发数据字节数</param>
+ <returns>
+ 小于0：启动发送失败（参考TCPSendStatus）
+ 等于0：待发字节数为0或启动成功
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.SendData(System.Byte[],System.UInt32)">
+ <summary>
+ 阻塞型发送数据
+ </summary>
+ <param name="sp">待发数据数组</param>
+ <param name="sl">待发数据字节数</param>
+ <returns>
+ 小于0：发送失败（参考TCPSendStatus） 
+ 等于0：发送字节数为0
+ 大于0：实际发送字节数
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.SendData(System.Byte[],System.UInt32,System.UInt32)">
+ <summary>
+ 阻塞型发送数据
+ </summary>
+ <param name="sp">待发数据数组</param>
+ <param name="offset">待发数据在数组中的起始偏移字节数</param>
+ <param name="sl">待发数据字节数</param>
+ <returns>
+ 小于0：发送失败（参考TCPSendStatus） 
+ 等于0：发送字节数为0
+ 大于0：实际发送字节数
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.Close">
+ <summary>
+ 关闭（连接状态-->断开  正在侦听-->停止侦听   正在连接-->停止连接）
+ 如果有连接，则发送挥手请求，等对端确认后
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.TCP.CloseNow">
+ <summary>
+ 关闭（连接状态-->断开  正在侦听-->停止侦听   正在连接-->停止连接）
+ 如果有连接，马上断开，不管是否有数据未发送完成
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.UDP_Old.UDPStartReceive(System.UInt32)">
+ <summary>
+ UDP启动接收
+ </summary>
+ <param name="remoteportnum">侦听接收端口</param>
+ <returns>True:启动成功 False:启动失败</returns>
+ <remarks>所有网卡的对应端口，都可以收到数据</remarks>
+</member>
+<member name="M:MyDll.UDP_Old.UDPStopReceive">
+ <summary>
+ 停止接收
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.UDP_Old.UDPSendData(System.String,System.String,System.Byte[],System.UInt32,System.UInt32,System.String)">
+ <summary>
+ UDP发送数据
+ </summary>
+ <param name="DIP">远程设备IP，当为255.255.255.255时，如果有多张网卡，则会多张网卡一起依次广播</param>
+ <param name="DPort">远程设备端口号</param>
+ <param name="SendData">待发数据首地址</param>
+ <param name="offset">偏移字节量</param>
+ <param name="SendL">待发数据字节数</param>
+ <param name="SPort">源端口号，随机请输入0</param>
+ <returns>小于0:发送失败 大等于0:实际发送字节数</returns>
+ <remarks>支持点对点(如192.168.1.2)、直接广播(如192.168.1.255)、本地广播(255.255.255.255)</remarks>
+</member>
+<member name="M:MyDll.UDP_Old.UDPSendData(System.String,System.String,System.String,System.Byte[],System.UInt32,System.UInt32,System.String)">
+ <summary>
+ UDP发送数据
+ </summary>
+ <param name="NetCardName">网卡名</param>
+ <param name="DIP">远程设备IP，当为255.255.255.255时，如果有多张网卡，则会从指定的网卡名的网卡广播出去</param>
+ <param name="DPort">远程设备端口号</param>
+ <param name="SendData">待发数据首地址</param>
+ <param name="offset">偏移字节量</param>
+ <param name="SendL">待发数据字节数</param>
+ <param name="SPort">源端口号，随机请输入0</param>
+ <returns>小于0:发送失败 大等于0:实际发送字节数</returns>
+ <remarks>支持点对点(如192.168.1.2)、直接广播(如192.168.1.255)、本地广播(255.255.255.255)</remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.ReadCellValue(System.String,System.String,System.String,System.String@)">
+ <summary>
+ 读单元格的值
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="range">单元格座标，如A1</param>
+ <param name="result">读到的值</param>
+ <returns>True:表示读取成功 False：表示读取失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.ReadCellValue_GoOn(System.String,System.String,System.String,System.String@)">
+ <summary>
+ 连续读单元格的值
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="range">单元格座标，如A1</param>
+ <param name="result">读到的值</param>
+ <returns>True:表示读取成功 False：表示读取失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.ReadCellValue(System.String,System.String,System.UInt32,System.UInt32,System.String@)">
+ <summary>
+ ReadCellValue
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="rn">行索引号，从1开始</param>
+ <param name="cn">列索引号，从1开始</param>
+ <param name="result">读到的值</param>
+ <returns>True:表示读取成功 False：表示读取失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.ReadCellValue_GoOn(System.String,System.String,System.UInt32,System.UInt32,System.String@)">
+ <summary>
+ 连续读单元格的值
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="rn">行索引号，从1开始</param>
+ <param name="cn">列索引号，从1开始</param>
+ <param name="result">读到的值</param>
+ <returns>True:表示读取成功 False：表示读取失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.WriteCellValue(System.String,System.String,System.String,System.String)">
+ <summary>
+ 写单元格值
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="range">单元格座标，如A1</param>
+ <param name="wstr">待写内容</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.WriteCellValue(System.String,System.String,System.UInt32,System.UInt32,System.String)">
+ <summary>
+ 写单元格值
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="rn">行索引号，从1开始</param>
+ <param name="cn">列索引号，从1开始</param>
+ <param name="wstr">待写内容</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.FullReplace(System.String,System.String,System.String,System.String)">
+ <summary>
+ 指定工作簿名全替换(将findstr 用 repstr替换)
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="findstr">待替换字符串</param>
+ <param name="repstr">替换字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.FullReplace_GoOn(System.String,System.String,System.String,System.String)">
+ <summary>
+ 连续多次替换操作，首次及后续都是用该接口，替换结束后，需要调用FullReplace_Close进行关闭
+ </summary>
+ <param name="ffn">.xls全文件名</param>
+ <param name="sheet">工作簿名</param>
+ <param name="findstr">待替换字符串</param>
+ <param name="repstr">替换字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.FullReplace_Close(System.Boolean)">
+ <summary>
+ 连续多次替换操作结束后的关闭函数
+ </summary>
+ <param name="saveflag">True:保存并关闭 False:不保存关闭</param>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelOPR.GoOn_Close(System.Boolean)">
+ <summary>
+ 连续多次GoOn操作结束后的关闭函数
+ </summary>
+ <param name="saveflag">True:保存并关闭 False:不保存关闭</param>
+ <remarks></remarks>
+</member>
+<member name="T:MyDll.InterIPMACClass">
+ <summary>
+ 内部IP地址信息的功能类，外部是看不见的
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.获取本机IP地址">
+ <summary>
+ 获取本机IP地址
+ </summary>
+ <returns>返回为""表示获取失败，其他字符串则为IP地址</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.获取本机IP地址串">
+ <summary>
+ 获取本机IP地址(支持多个IP地址返回)
+ </summary>
+ <returns>返回本机IP地址串</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.IPV4地址校验(System.String)">
+ <summary>
+ IP地址校验
+ </summary>
+ <param name="IP">待校验IP地址--如（"192.168.1.2"）</param>
+ <returns>False:非法IP地址格式  True:合法IP地址格式</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.IPV4地址串转IPV4地址(System.String)">
+ <summary>
+ IPV4的字符串 转 数值
+ </summary>
+ <param name="IP">IP地址串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.IPV4地址转IPV4地址串(System.Int32[])">
+ <summary>
+ IPV4的地址转IPV4字符串
+ </summary>
+ <param name="IP">IP地址</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.端口号校验(System.String)">
+ <summary>
+ 端口号校验(字符串型端口号 )
+ </summary>
+ <param name="端口号">待校验字符串型端口</param>
+ <returns>False:非法端口号  True:合法端口号</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.InterIPMACClass.端口号校验(System.UInt32)">
+ <summary>
+ 端口号校验(数值型端口号)
+ </summary>
+ <param name="端口号">待校验数值型端口</param>
+ <returns>False:非法端口号  True:合法端口号</returns>
+ <remarks></remarks>
+</member>
+<member name="T:MyDll.InterTCPServerClass">
+ <summary>
+ 内部TCP服务端的功能类，外部是看不见的
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:MyDll.AccessDataBaseOPR">
+ <summary>
+ Access数据库操作
+ 采用ACE方式(Microsoft.ACE.OLEDB.12.0)来访问数据库，故
+ 需要手动安装 微软数据库访问引擎2010 AccessDatabaseEngine2010_X64.exe 或 AccessDatabaseEngine2010.exe
+ 这样，好处在于，即使某台PC未安装Office办公软件，如只安装了WPS，则只要安装 微软数据库访问引擎2010后 仍可以正常访问数据库
+ 而原先JET方式(Microsoft.Jet.OLEDB.4.0)，由于只支持32位的，且Excel也只支持到2003(excelled2007及以上才有支持Select操作)。
+ 这时，如果PC未安装Office办公软件，则需要安装Office办公软件才可以访问数据库。
+ 
+ 采用Oracle连接数据库
+ 
+ 各种数据库连接字符串查询网站：
+ https://www.connectionstrings.com/
+ 
+ 数据库要求：
+ 【1】、目前暂只支持内容为“文本”的数据库操作
+ 【2】、数据库需要存在“主键”
+ 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String[],System.String[],System.String[],System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="VisibleSecName">筛选段名串 或 显示段名串</param>
+ <param name="ConditionSecName">筛选条件段名串</param>
+ <param name="ConditionSecValue">筛选条件段值串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>按查询条件，查询指定列</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String,System.String[],System.String[],System.String[],System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="VisibleSecName">筛选段名串 或 显示段名串</param>
+ <param name="ConditionSecName">筛选条件段名串</param>
+ <param name="ConditionSecValue">筛选条件段值串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>按查询条件，查询指定列</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String[],System.String[],System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="ConditionSecName">筛选条件段名串</param>
+ <param name="ConditionSecValue">筛选条件段值串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>按查询条件，查询所有列   条件关系为AND</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String,System.String[],System.String[],System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="ConditionSecName">筛选条件段名串</param>
+ <param name="ConditionSecValue">筛选条件段值串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>按查询条件，查询所有列   条件关系为AND</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String[],System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="VisibleSecName">筛选段名串 或 显示段名串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>查询指定列所有记录</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String,System.String[],System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="VisibleSecName">筛选段名串 或 显示段名串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>查询指定列所有记录</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>查询所有列所有记录</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String,System.Data.DataSet@)">
+ <summary>
+ 查询记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks>查询所有列所有记录</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String[],System.String[],System.String[],System.String@)">
+ <summary>
+ 查询并返回首行首列记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="VisibleSecName">筛选段名串</param>
+ <param name="ConditionSecName">筛选条件段名串</param>
+ <param name="ConditionSecValue">筛选条件段值串</param>
+ <param name="ReturnSTR">返回的首行首列值</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.QueryRecord(System.String,System.String,System.String,System.String[],System.String[],System.String[],System.String@)">
+ <summary>
+ 查询并返回首行首列记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="VisibleSecName">筛选段名串</param>
+ <param name="ConditionSecName">筛选条件段名串</param>
+ <param name="ConditionSecValue">筛选条件段值串</param>
+ <param name="ReturnSTR">返回的首行首列值</param>
+ <returns>OK表示查询成功 其他查询失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.AddRecord(System.String,System.String,System.String[],System.String[])">
+ <summary>
+ 添加记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="AddSecName">添加段名串</param>
+ <param name="AddSecValue">添加段值串</param>
+ <returns>OK表示添加成功 其他添加失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.AddRecord(System.String,System.String,System.String,System.String[],System.String[])">
+ <summary>
+ 添加记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="AddSecName">添加段名串</param>
+ <param name="AddSecValue">添加段值串</param>
+ <returns>OK表示添加成功 其他添加失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.DeleteRecord(System.String,System.String,System.String[],System.String[])">
+ <summary>
+ 删除记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="DelConditionSecName">删除条件段名串</param>
+ <param name="DelConditionSecValue">删除条件段值串</param>
+ <returns>OK表示删除成功 其他删除失败</returns>
+ <remarks>各条件之间是 与 的关系</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.DeleteRecord(System.String,System.String,System.String,System.String[],System.String[])">
+ <summary>
+ 删除记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="DelConditionSecName">删除条件段名串</param>
+ <param name="DelConditionSecValue">删除条件段值串</param>
+ <returns>OK表示删除成功 其他删除失败</returns>
+ <remarks>各条件之间是 与 的关系</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.DeleteRecord(System.String,System.String)">
+ <summary>
+ 删除所有记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <returns>OK表示删除成功 其他删除失败</returns>
+ <remarks>删除表中所有记录</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.DeleteRecord(System.String,System.String,System.String)">
+ <summary>
+ 删除所有记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <returns>OK表示删除成功 其他删除失败</returns>
+ <remarks>删除表中所有记录</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.ModifyRecord(System.String,System.String,System.String[],System.String[],System.String[],System.String[])">
+ <summary>
+ 修改记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="ModiSecName">修改段名串</param>
+ <param name="ModiSecValue">修改段值串</param>
+ <param name="ModiConditionSecName">修改条件段名串</param>
+ <param name="ModiConditionSecValue">修改条件段值串</param>
+ <returns>OK表示修改成功 其他修改失败</returns>
+ <remarks>各条件之间是 与 的关系</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.ModifyRecord(System.String,System.String,System.String,System.String[],System.String[],System.String[],System.String[])">
+ <summary>
+ 修改记录
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="TabName">表名</param>
+ <param name="passwords">密码</param>
+ <param name="ModiSecName">修改段名串</param>
+ <param name="ModiSecValue">修改段值串</param>
+ <param name="ModiConditionSecName">修改条件段名串</param>
+ <param name="ModiConditionSecValue">修改条件段值串</param>
+ <returns>OK表示修改成功 其他修改失败</returns>
+ <remarks>各条件之间是 与 的关系</remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.Exe_SQL(System.String,System.String,System.Data.DataSet@)">
+ <summary>
+ 执行查询SQL语句
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="Sqlstr">SQL语句串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.Exe_SQL(System.String,System.String,System.String,System.Data.DataSet@)">
+ <summary>
+ 执行查询SQL语句
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="passwords">密码</param>
+ <param name="Sqlstr">SQL语句串</param>
+ <param name="RecordS">查询到的数据集</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.Exxe_SQL(System.String,System.String,System.String@)">
+ <summary>
+ 执行查询SQL语句，并返回首行首列的数据
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="Sqlstr">SQL语句串</param>
+ <param name="ReturnSTR">查询到的字符串</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.Exe_SQL(System.String,System.String,System.String,System.String@)">
+ <summary>
+ 执行查询SQL语句，并返回首行首列的数据
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="passwords">密码</param>
+ <param name="Sqlstr">SQL语句串</param>
+ <param name="ReturnSTR">查询到的字符串</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.Exe_SQL(System.String,System.String)">
+ <summary>
+ 执行非查询SQL语句
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="Sqlstr">SQL语句串</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.Exe_SQL(System.String,System.String,System.String)">
+ <summary>
+ 执行非查询SQL语句
+ </summary>
+ <param name="LibNameFullFile">库名全文件名</param>
+ <param name="passwords">密码</param>
+ <param name="Sqlstr">SQL语句串</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.CheckFullFile(System.Object)">
+ <summary>
+ 检查全文件名是否有效
+ </summary>
+ <param name="ffn">Access全文件名</param>
+ <returns>OK表示有效 其他表示异常</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.AccessDataBaseOPR.LinkDataBaseAndExe(System.String,System.String)">
+ <summary>
+ 连接数据库 并 执行SQL
+ </summary>
+ <param name="ConnectSTR">连接数据库字符串</param>
+ <param name="SqlSTR">SQL语句</param>
+ <returns>OK表示执行成功 其他执行失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ExcelDataBaseOPR.WriteExcelOpr(System.String,System.String,System.String[0:,0:])">
+ <summary>
+ 写Excel文件操作
+ </summary>
+ <param name="excelfullname">excel全文件名，扩展名为.xls</param>
+ <param name="tablename">excel里的页名</param>
+ <param name="strarr">待写入的段名和段值二维数组</param>
+ <returns></returns>
+ <remarks>如果excel不存在，则新建一个；数组中首行数据需要为段名，接着可以有多行段值</remarks>
+</member>
+<member name="T:MyDll.FileOPR">
+ <summary>
+ 文件操作库
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileOPR.GetFileData(System.String,System.Byte[]@,System.Int32)">
+ <summary>
+ 获取指定绝对路径下的文件的数据
+ </summary>
+ <param name="FullFileName">全文件名---如(F:\abc\def.txt)</param>
+ <param name="FileDataSave">文件字节数据存放的首地址</param>
+ <param name="FileDataSaveLong">预读取字节数据的长度，单位:字节,取值范围:大等于0  为0时可以提前结束读取数据操作</param>
+ <returns>
+ 小于0:表示文件不存在或获取失败  
+ 大等于0:表示获取文件数据的字节数
+ </returns>
+ <remarks>
+ 如果首次获取文件数据，则会自动打开文件，如果非首次获取文件数据，则会紧接上次获取之后的位置获取新的文件数据，直至完成 
+ </remarks>
+</member>
+<member name="M:MyDll.FileOPR.GetFileData(System.String,System.UInt64,System.Byte[]@,System.Int32)">
+ <summary>
+ 获取从指定绝对路径下的文件的偏移地址起的数据
+ </summary>
+ <param name="FullFileName">全文件名---如(F:\abc\def.txt)</param>
+ <param name="Offset">偏移位置，从0开始算，单位字节</param>
+ <param name="FileDataSave">文件字节数据存放的首地址</param>
+ <param name="FileDataSaveLong">预读取字节数据的长度，单位:字节,取值范围:大等于0  为0时可以提前结束读取数据操作</param>
+ <returns>
+ 小于0:表示文件不存在或获取失败（-1:获取文件长度为负数  -2:文件不存在 -3:获取偏移位置越界 -4:获取失败）  
+ 大等于0:表示获取文件数据的字节数
+ </returns>
+ <remarks>
+ 如果首次获取文件数据，则会自动打开文件，如果非首次获取文件数据，则会从偏移位置起获取指定长度的文件数据
+ </remarks>
+</member>
+<member name="M:MyDll.FileOPR.DataSaveFile(System.String,System.Byte[],System.Int32,System.Boolean)">
+ <summary>
+ 将数据写到指定绝对路径的文件中
+ </summary>
+ <param name="FullFileName">预写入的文件所在的全文件名</param>
+ <param name="FileDataSave">预写入字节数据的首地址</param>
+ <param name="FileDataSaveLong">写入的长度，单位:字节 取值范围>=0  为0时，可以结束本文件的写入</param>
+ <param name="OverWrite">True:表示覆盖写入  False:表示添加写入</param>
+ <returns>
+ 小于0:表示写入失败
+ 大等于0:表示实际写入的字节数
+ </returns>
+ <remarks>
+ 首次写入如果文件不存在，则会自动创建文件，并将数据写入
+ 非首次写入，则自动将数据紧接着上次写完的位置上写入
+ </remarks>
+</member>
+<member name="M:MyDll.FileOPR.FileOverCopy(System.String,System.UInt64,System.UInt64,System.String)">
+ <summary>
+ 从源文件选择一段数据覆盖拷贝到目标文件
+ </summary>
+ <param name="srcffn">源文件全文件名</param>
+ <param name="startoffset">源文件起始拷贝偏移量，单位字节</param>
+ <param name="copybytenum">拷贝字节数</param>
+ <param name="desffn">目标文件全文件名</param>
+ <returns>小于0:拷贝失败 其他值:实际拷贝的字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileOPR.CheckFileExist(System.String)">
+ <summary>
+ 检查文件是否存在
+ </summary>
+ <param name="FullFileName">待检查文件的全文件名(路径+文件名+扩展名)</param>
+ <returns>
+ True:表示文件存在
+ False:表示文件不存在
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.FileOPR.GetFileSize(System.String)">
+ <summary>
+ 获取文件的大小，单位：字节
+ </summary>
+ <param name="FullFileName">待获取文件大小的全文件名(路径+文件名+扩展名)</param>
+ <returns>
+ 小于0表示文件不存在 或 获取失败
+ 大等于0表示文件的字节数
+ </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IsASCII(System.String)">
+ <summary>
+ 判断是否为Ascii串（33~126）
+ </summary>
+ <param name="str"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IsNUMBER(System.String)">
+ <summary>
+ 判断是否数字串
+ </summary>
+ <param name="str"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IsInteger(System.String)">
+ <summary>
+ 判断字符串是否为整型数
+ </summary>
+ <param name="s">待判断字符串</param>
+ <returns>True:是   False:不是</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IsDouble(System.String)">
+ <summary>
+ 判断字符串是否为浮点数
+ 注意：整数也会被判断是浮点数
+ </summary>
+ <param name="s">待判断字符串</param>
+ <returns>True:是   False:不是</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.GetHexStringToByte_936(System.String)">
+ <summary>
+ 从字符串中获取十六进制的字符，转为字节数组
+ 字符串中只要想邻的2个字符符合十六进制就会转换成一个字节
+ </summary>
+ <param name="textstr"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.SmallByteToInt(System.Byte[])">
+ <summary>
+ 小端字节 转 整型
+ </summary>
+ <param name="bdata">小端字节数组</param>
+ <returns>整型数值</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.BigByteToInt(System.Byte[])">
+ <summary>
+ 大端字节 转 整型
+ </summary>
+ <param name="bdata">大端字节数组</param>
+ <returns>整型数值</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IntToSmall4Byte(System.Int32)">
+ <summary>
+ 数值转小端存放的4字节
+ </summary>
+ <param name="num">待转数值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IntToBig4Byte(System.Int32)">
+ <summary>
+ 数值转大端存放的4字节
+ </summary>
+ <param name="num">待转数值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.OxStrToInt(System.String,System.Int64@)">
+ <summary>
+ 0x开头的十六进制数值字符串 转 十进制数值字符串
+ </summary>
+ <param name="OxStr">待转换的十六进制数值字符串</param>
+ <param name="IntVal">返回的十进制数值</param>
+ <returns>0:转换成功 小于0:转换失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.IntToOxStr(System.Int64,System.String@)">
+ <summary>
+ 将十进制数值 转 0x开头的十六进制数值字符串
+ </summary>
+ <param name="IntVal">待转换的十进制数值</param>
+ <param name="OxStr">转换后的十六进制数值字符串</param>
+ <returns>0:转换成功 小于0:转换失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.ByteTo0xStr(System.Byte)">
+ <summary>
+ 字节值 转 字节串
+ </summary>
+ <param name="b">字节值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.ByteTo0xStr(System.Byte,System.String@)">
+ <summary>
+ 字节值 转 字节串
+ </summary>
+ <param name="b">字节值</param>
+ <param name="OxStr">返回的字节串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.CheckIsNetPort(System.String)">
+ <summary>
+ 判断字符串是否为网络端口值
+ </summary>
+ <param name="pn">网络端口值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.CheckIsNetIP(System.String)">
+ <summary>
+ 判断字符串是否为网络IP地址
+ </summary>
+ <param name="ips">网络IP字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.NetIPSToNetIPV(System.String)">
+ <summary>
+ 网络IP字符串 转 网络IP值
+ </summary>
+ <param name="ips">网络IP字符串</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.NetIPVToNetIPS(System.Int32[])">
+ <summary>
+ 网络IP值 转 网络IP字符串
+ </summary>
+ <param name="ip">网络IP值</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.获取子字符串数(System.String,System.String)">
+ <summary>
+ 计算母字符串中以分隔符划分的子字符串数,忽略首尾出现的分隔符
+ </summary>
+ <param name="母字符串">待计算的字符串</param>
+ <param name="分隔符">分隔标识符</param>
+ <returns>返回子字符串数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.获取子字符串(System.String,System.String,System.UInt32,System.String@)">
+ <summary>
+ 从母字符串中根据分隔符为标识提取指定索引号的子字符串并返回子字符串
+ </summary>
+ <param name="母字符串">待提取的字符串</param>
+ <param name="分隔符">分隔标识符</param>
+ <param name="子索引号">提取索引号，从0开始</param>
+ <param name="子字符串">存放提取到的字符串</param>
+ <returns>真:表示操作成功 假:表示操作失败</returns>
+ <remarks>不支持中文分隔符</remarks>
+</member>
+<member name="M:MyDll.OtherFUN.获取子字符串(System.String,System.String,System.String@)">
+ <summary>
+ 从母字符串中根据分隔符为标识提取各子字符串并返回子字符串
+ </summary>
+ <param name="母字符串">母字符串</param>
+ <param name="分隔符">分隔符，支持中文且多个字节</param>
+ <param name="结果">操作结果</param>
+ <returns>子字符串数组</returns>
+ <remarks>支持中文</remarks>
+</member>
+<member name="M:MyDll.OtherFUN.获取子字符串(System.String,System.String)">
+ <summary>
+ 从母字符串中根据分隔符为标识提取各子字符串并返回子字符串
+ </summary>
+ <param name="母字符串">母字符串</param>
+ <param name="分隔符">分隔符，支持中文且多个字节</param>
+ <returns>子字符串数组</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.获取子字符串V2(System.String,System.String)">
+ <summary>
+ V2版的获取子字符串函数
+ </summary>
+ <param name="母字符串"></param>
+ <param name="分隔符">支持多字节和空格的分隔</param>
+ <returns></returns>
+ <remarks>修复了原版当分隔符在首 或 尾时，字符串个数不对的问题</remarks>
+</member>
+<member name="M:MyDll.OtherFUN.OxByteStrToByteArray(System.String)">
+ <summary>
+ 将0x和,组成的字符串转为数值型
+ </summary>
+ <param name="字符串"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.ByteArrayTo0xByteStr(System.Byte[])">
+ <summary>
+ 将字节数组 转 0x字符串
+ </summary>
+ <param name="bytearr">字节数组</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.JSON_Decode(System.Byte[],System.Int32,System.Collections.ArrayList@,System.Collections.ArrayList@)">
+ <summary>
+ 一级JSON对象字符串解码，支持中文
+ {"段名1":"段值1","段名2":"段值2"}
+ </summary>
+ <param name="JsonData">JSON字节数组首地址</param>
+ <param name="JsonDataLen">字节长度</param>
+ <param name="DName">段名保存空间</param>
+ <param name="DValue">段值保存空间</param>
+ <returns>大等于0:已解码的字节长度，-1:语法错误 </returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.OtherFUN.AbsoluteAddressToRelativeAddress(System.String,System.String)">
+ <summary>
+ 绝对地址文件(路径) 转 相对地址文件(路径)
+ </summary>
+ <param name="str">绝对地址文件(路径)</param>
+ <param name="basepath">基准路径</param>
+ <returns>相对地址文件(路径)</returns>
+</member>
+<member name="M:MyDll.OtherFUN.RelativeAddressToAbsoluteAddress(System.String,System.String)">
+ <summary>
+ 相对地址文件(路径) 转 绝对地址文件(路径)
+ </summary>
+ <param name="xdstr">相对地址文件(路径)</param>
+ <param name="basepath">基准路径</param>
+ <returns>绝对地址文件(路径)</returns>
+</member>
+<member name="M:MyDll.OtherFUN.IsFFN(System.String)">
+ <summary>
+ 判断字符串是否为全文件名
+ </summary>
+ <param name="str">待判断字符串</param>
+ <returns>False:不是  True:是</returns>
+</member>
+<member name="T:MyDll.ServerTCP">
+ <summary>
+ TCP服务端通讯协议库
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ServerTCP.ReceClientDataEvent">
+ <summary>
+ 接收到客户端传来的数据事件
+ </summary>
+ <param name="IP">客户端的IP地址</param>
+ <param name="Port">客户端的端口号</param>
+ <param name="ReceData">接收到字节数据的首地址</param>
+ <param name="DataCount">字节数据的长度，单位:字节</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ServerTCP.ClientCloseLinkEvent">
+ <summary>
+ 客户端关闭连接事件
+ </summary>
+ <param name="IP">客户端IP地址</param>
+ <param name="Port">客户端端口号</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ServerTCP.ClientLinkEvent">
+ <summary>
+ 客户端已连接事件
+ </summary>
+ <param name="IP">客户端IP地址</param>
+ <param name="Port">客户端端口号</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ServerTCP.SeverCloseListenEvent">
+ <summary>
+ 服务器关闭侦听事件(侦听线程异常事件)
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ServerTCP.OpenSeverListen(System.String,System.UInt32,System.UInt32,System.UInt32)">
+ <summary>
+ 启动服务端的侦听
+ </summary>
+ <param name="IP">本机IP地址--如（"192.168.1.2"）</param>
+ <param name="Port">侦听端口号--如（8080）</param>
+ <param name="UserNum">支持客户端连接数</param>
+ <param name="TimeOut">服务器未通讯超时值，单位:毫秒，0表示关闭该功能 大于0表示在规定的时间内没有数据流动，则服务器自动切断与客户的连接</param>
+ <returns>True:表示启动侦听成功  False:表示启动侦听失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ServerTCP.OpenSeverListen(System.UInt32,System.UInt32,System.UInt32)">
+ <summary>
+ 启动服务端的侦听(自动获取本机IP地址)
+ </summary>
+ <param name="Port">侦听端口号--如（8080）</param>
+ <param name="UserNum">支持客户端连接数</param>
+ <param name="TimeOut">服务器未通讯超时值，单位:毫秒，0表示关闭该功能 大于0表示在规定的时间内没有数据流动，则服务器自动切断与客户的连接</param>
+ <returns>True:表示启动侦听成功  False:表示启动侦听失败</returns>
+ <remarks>如果存在多个IP地址 或 获取IP地址失败，将返回False</remarks>
+</member>
+<member name="M:MyDll.ServerTCP.ServerSendData(System.String,System.String,System.Byte[])">
+ <summary>
+ 服务端发送数据(只能给和服务端连接上的客户端发送数据)
+ </summary>
+ <param name="IP">客户端IP地址--如（"192.168.1.2"）</param>
+ <param name="Port">客户端端口--如（8080）</param>
+ <param name="SendData">发送字节数据的首地址，注意数组长度应小于65536个字节</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ServerTCP.CloseServerListen">
+ <summary>
+ 关闭服务端侦听(退出服务端侦听)
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ServerTCP.CloseClientLink(System.String,System.String,System.String)">
+ <summary>
+ 断开指定客户端的连接
+ </summary>
+ <param name="IP">客户端IP地址--如（"192.168.1.2"）</param>
+ <param name="Port">客户端端口--如（8080）</param>
+ <param name="Inf">发给客户端的信息，注意:该信息会在断开之前发送给客户端</param>
+ <remarks></remarks>
+</member>
+<member name="T:MyDll.ClientTCP">
+ <summary>
+ TCP客户端通讯协议库
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ClientTCP.ClientReceDataEvent">
+ <summary>
+ 接收到服务端传来数据的事件
+ </summary>
+ <param name="SaveData">字节数据首地址</param>
+ <param name="DataCount">字节数据长度，单位：字节</param>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ClientTCP.DisConnectEvent">
+ <summary>
+ 断开事件
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ClientTCP.ConnectEvent">
+ <summary>
+ 连上事件
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ClientTCP.ConnectFailEvent">
+ <summary>
+ 连接失败事件---（服务端有可能未找到）
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="E:MyDll.ClientTCP.EnjoinConnectEvent">
+ <summary>
+ 禁止接入事件---（服务端有找到，但不允许接入）
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.ClientSendData(System.String,System.UInt32,System.Byte[])">
+ <summary>
+ 客户端发送数据的功能函数(可自动连接服务器)
+ </summary>
+ <param name="IP">服务器的IP地址--如（"192.168.1.2"）</param>
+ <param name="Port">服务器的通信端口--如（8080）</param>
+ <param name="SendData">待发送数据数组，字节数据长度不可大于65535 </param>
+ <returns>小于0表示发送错误 或 服务器不存在  大于0的为实际的发送字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.ClientSendData(System.Byte[])">
+ <summary>
+ 客户端发送数据
+ </summary>
+ <param name="SendData">待发送数据数组，字节数据长度不可大于65535</param>
+ <returns>小于0表示发送错误 或 服务器不存在  大于0的为实际的发送字节数</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.ClientSendData(System.Byte[],System.UInt32)">
+ <summary>
+ 客户端发送数据
+ </summary>
+ <param name="SendData">待发送数据数组，字节数据长度不可大于65535</param>
+ <param name="SDL">发送字节数</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.NonBlockConnectServer(System.String,System.UInt32)">
+ <summary>
+ 非阻塞型连接服务器
+ </summary>
+ <param name="IP"></param>
+ <param name="Port"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.ConnectServer(System.String,System.UInt32)">
+ <summary>
+ 阻塞型连接服务器
+ </summary>
+ <param name="IP">服务器的IP地址--如（"192.168.1.2"）</param>
+ <param name="Port">服务器的通信端口--如（8080）</param>
+ <returns>True:连接服务器成功 False:连接服务器失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.StopConnect">
+ <summary>
+ 停止正在连接的操作
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ClientTCP.ClientClose">
+ <summary>
+ 断开连接
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.UDP.UDPOpen(System.String,System.UInt32)">
+ <summary>
+ UDP开启
+ </summary>
+ <param name="bindip">预绑定的IP地址</param>
+ <param name="listenPort">侦听接收端口</param>
+ <remarks>所有网卡的对应端口，都可以收到数据</remarks>
+</member>
+<member name="M:MyDll.UDP.UDPClose">
+ <summary>
+ 停止接收
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.UDP.UDPSendData(System.String,System.String,System.Byte[],System.UInt32,System.UInt32,System.String)">
+ <summary>
+ UDP发送数据
+ </summary>
+ <param name="DIP">远程设备IP</param>
+ <param name="DPort">远程设备端口号</param>
+ <param name="SendData">待发数据首地址</param>
+ <param name="offset">偏移字节量</param>
+ <param name="SendL">待发数据字节数</param>
+ <param name="SPort">源端口号，随机请输入0</param>
+ <returns>小于0:发送失败 大等于0:实际发送字节数</returns>
+ <remarks>支持点对点(如192.168.1.2)、直接广播(如192.168.1.255)、本地广播(255.255.255.255)</remarks>
+</member>
+<member name="M:MyDll.ParaTabPage.#ctor(MyDll.ParaTabPage_Base.KeyInfConfig)">
+ <summary>
+ 实例化时，需要事先给定本TabPage页按键图片及名称    ''' 
+ </summary>
+ <param name="cfg">配置结构体。如果Tabel_Name不知，可以为""</param>
+</member>
+<member name="M:MyDll.ParaTabPage.GenerateFullTabParaFromIni(MyDll.ParaTabPage_Base.LocalParaTable)">
+ <summary>
+ 从指定的lpt中生成完整的TabPage页
+ </summary>
+ <param name="lpt">本地参数表类型</param>
+ <returns>Nothing:生成失败 非Nothing:生成成功</returns>
+</member>
+<member name="M:MyDll.ParaTabPage.GenerateFullTabParaFromStr(System.String,System.Int32)">
+ <summary>
+ 从指定STR中生成完整的TabPage页
+ </summary>
+ <param name="strtemp">Json格式的参数字符串</param>
+ <param name="tn">为所要获取的表索引号</param>
+ <returns>Nothing:生成失败 非Nothing:生成成功</returns>
+</member>
+<member name="M:MyDll.ParaTabPage.GetParaValueFromIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct[]@)">
+ <summary>
+ 根据结构化参数中的参数名，从指定的ini全文件名中，获取对应的参数值
+ 为代码提供参数值获取接口
+ </summary>
+ <param name="iniffn">ini文件全文件名</param>
+ <param name="default_para_struct">事先含有参数名的结构体，用于返回获取到的参数值</param>
+ <returns>"OK":表示获取成功，其他值:表示获取失败</returns>
+</member>
+<member name="M:MyDll.ParaTabPage.SetParaAttributeToIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct)">
+ <summary>
+ 将参数信息修改到指定的ini全文件名中（参数名要存在）
+ 为代码提供参数设置接口
+ </summary>
+ <param name="iniffn">ini文件全文件名</param>
+ <param name="para_struct">待设置的参数信息</param>
+ <returns>"OK":表示设置成功，其他值:表示设置失败</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaTabPage.InputParaAttributeToIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct)">
+ <summary>
+ 将参数信息导入指定的ini全文件名中（参数名要存在）
+ 为代码提供参数设置接口
+ </summary>
+ <param name="iniffn">ini文件全文件名</param>
+ <param name="para_struct">待设置的参数信息</param>
+ <returns>"OK":表示设置成功，其他值:表示设置失败</returns>
+ <remarks>导入参数专用</remarks>
+</member>
+<member name="M:MyDll.ParaTabPage.GenerateDefaultParaToIni(System.String,MyDll.ParaTabPage_Base.IniParaStruct[],System.String)">
+ <summary>
+ 用于根据输入的结构参数，生成.ini文件
+ </summary>
+ <param name="tabname">表名，用于显示在选项页上的名字</param>
+ <param name="default_para_struct">默认结构体参数</param>
+ <param name="iniffn">保存的ini全文件名</param>
+ <returns>"OK":表示生成成功，其他值:表示生成失败</returns>
+</member>
+<member name="M:MyDll.ParaTabPage.JsonSetParaAckStrProcess(System.String)">
+ <summary>
+ 判断是否为参数设置应答的Json串
+ </summary>
+ <param name="strtemp"></param>
+ <returns>小于0:不是   0:是，但表名不一样   大于0:是</returns>
+</member>
+<member name="M:MyDll.ParaTabPage.GetTableName">
+ <summary>
+ 获取当前参数表的表名
+ </summary>
+ <returns>返回当前参数表的表名</returns>
+ <remarks></remarks>
+</member>
+<member name="M:MyDll.ParaTabPage.ModifyStatusINF(System.String)">
+ <summary>
+ 修改状态信息
+ </summary>
+ <param name="statusinf">状态信息</param>
+ <remarks>无</remarks>
+</member>
+<member name="M:MyDll.ParaTabPage.IsAndProcessParaJsonFormat(System.Object,System.Boolean@,System.Int32)">
+ <summary>
+ 判断并处理参数请求应答格式的Json对象
+ </summary>
+ <param name="obj">待处理Json对象</param>
+ <param name="result">处理结果 True:表示是参数表 False:表示不是参数表</param>
+ <param name="ti">待获取第几张表</param>
+ <returns>返回1张参数表</returns>
+</member>
+<member name="M:MyDll.ParaTabPage.IsAndProcessParaSetAckJsonFormat(System.String,System.String@,System.Boolean@)">
+ <summary>
+ 判断是否为参数设置的应答Json串
+ </summary>
+ <param name="strtemp">待解码的Json串</param>
+ <param name="tname">返回表名</param>
+ <param name="result">返回True:是参数设置应答包 False:不是参数设置应答包</param>
+ <returns></returns>
+</member>
+<member name="M:MyDll.ParaTabPage.FillDataToTabPage(MyDll.ParaTabPage.ParaList,MyDll.ParaTabPage_Base.KeyInfConfig)">
+ <summary>
+ 往生成的空白TabPage页填充内容
+ </summary>
+ <param name="paratab"></param>
+ <param name="csi"></param>
+ <returns></returns>
+</member>
+<member name="M:MyDll.ParaTabPage.GenerateFreeParaTabPage(MyDll.ParaTabPage_Base.KeyInfConfig)">
+ <summary>
+ 生成空白TabPage页
+ </summary>
+ <param name="csi"></param>
+ <returns></returns>
+</member>
+</members>
+</doc>
